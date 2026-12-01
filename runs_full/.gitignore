@@ -1,0 +1,10 @@
+# Large, rebuildable or machine-local files (kept out of git)
+ckpt_*/
+cache_aug/
+weights/
+weights_aug/
+results/test/cache/
+**/videos/*.npy
+i3d_features.npz
+*.heartbeat
+logs/pushed_*

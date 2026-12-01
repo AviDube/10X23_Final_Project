@@ -1,0 +1,16 @@
+{
+ "loss_top20": 2.7372680784861245,
+ "loss_rest": 1.897912056605021,
+ "loss_all": 2.06578325881958,
+ "gain_all": -0.025751320181787017,
+ "gain_top20": 0.7720632402598858,
+ "shuf_gap_all": 0.6166588162581126,
+ "shuf_gap_top20": 1.4050346277157464,
+ "label": "FULL RUN",
+ "name": "baseline_aug_25000",
+ "run": "baseline_aug",
+ "step": 25000,
+ "n_eval": 1000,
+ "eval_subset_seed": 0,
+ "shuffle_perm_seed": 0
+}

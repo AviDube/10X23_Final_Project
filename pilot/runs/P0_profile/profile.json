@@ -1,0 +1,13 @@
+{
+ "micro_batch": 32,
+ "grad_accum": 2,
+ "steps": 200,
+ "step_time": 0.3434448109732734,
+ "step_time_std": 0.00042248287062213093,
+ "tokens_per_s": 95223.45062463325,
+ "peak_mem_allocated_gb": 17.705327616,
+ "peak_mem_reserved_gb": 20.105396224,
+ "hours_per_10k_steps": 0.9540133638146483,
+ "hours_full_100k_run": 9.540133638146484,
+ "gpu": "NVIDIA GeForce RTX 5090"
+}

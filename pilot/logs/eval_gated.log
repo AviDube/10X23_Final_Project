@@ -1,0 +1,12 @@
+/home/avid/gen_air/iVideoGPT/ivideogpt/utils/video_metric.py:58: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd(cast_inputs=torch.float32)
+/home/avid/gen_air/venv/lib/python3.10/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/avid/gen_air/venv/lib/python3.10/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+LlamaModel is using LlamaSdpaAttention, but `torch.nn.functional.scaled_dot_product_attention` does not support `output_attentions=True`. Falling back to the manual attention implementation, but specifying the manual implementation will be required from Transformers version v5.0.0 onwards. This warning can be removed using the argument `attn_implementation="eager"` when loading the model.
+/home/avid/gen_air/iVideoGPT/pilot/planB/fvd_planB.py:67: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  x = torch.from_numpy(np.asarray(vids_uint8[i:i + bs])).to(device).float()               # [b, T, C, H, W], 0..255
+verdict: Strong | CE all gap by step: [-0.005, -0.0056, -0.0052]
+{"psnr_true": [0.0562, [-0.0164, 0.1263]], "psnr_framemean_true": [0.0504, [-0.0208, 0.1193]], "lpips_true": [-0.0009, [-0.0018, -0.0]], "psnr_shuf": [0.004, [-0.0166, 0.0239]], "psnr_framemean_shuf": [0.0045, [-0.0187, 0.0264]], "lpips_shuf": [-0.0001, [-0.0006, 0.0004]]}
+FVD {'gated_true': 33.36, 'gated_shuf': 42.16, 'baseline_true': 32.8, 'baseline_shuf': 41.63, 'diff_true': {'point': 0.566897659973371, 'ci95': [-1.8035339789174485, 2.3911613303570443], 'excludes_0': False, 'n_boot': 10000, 'seed': 0}}

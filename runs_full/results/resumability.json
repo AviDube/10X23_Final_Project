@@ -1,0 +1,45 @@
+{
+ "label": "FULL RUN step 0.1 (read-only check; checkpoint not modified)",
+ "ckpt": "pilot/runs/baseline/ckpt_10000",
+ "files": [
+  "model.safetensors",
+  "train_state.pt",
+  "DONE"
+ ],
+ "train_state_keys": [
+  "opt",
+  "sched",
+  "step"
+ ],
+ "step": 10000,
+ "optimizer": {
+  "present": true,
+  "n_param_states": 113,
+  "state_fields": [
+   "exp_avg",
+   "exp_avg_sq",
+   "step"
+  ],
+  "adam_step": 10000.0,
+  "group_sizes": [
+   86,
+   27
+  ],
+  "lr": 9.931806517013612e-05,
+  "weight_decays": [
+   0.01,
+   0.0
+  ]
+ },
+ "scheduler": {
+  "present": true,
+  "last_epoch": 10000,
+  "last_lr": 9.931806517013612e-05
+ },
+ "sampler_state_saved": false,
+ "rng_state_saved": false,
+ "sampler_note": "not needed: train_pilot.Data.batch_indices(step) is a pure function of the step (rng([0, epoch]))",
+ "rng_note": "not needed: dropout RNG is reseeded every step with torch.manual_seed(1_000_000 + step); no other RNG is used in training",
+ "resumable": true,
+ "verdict": "Resumable exactly: model + AdamW moments + scheduler + step are saved; data order and dropout are deterministic in the step. The schedule was already the 100k cosine (total_steps 100000), so resuming continues the same LR curve."
+}

@@ -1,0 +1,82 @@
+/home/avid/gen_air/iVideoGPT/ivideogpt/utils/video_metric.py:58: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd(cast_inputs=torch.float32)
+/home/avid/gen_air/iVideoGPT/pilot/planB/fvd_planB.py:67: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  x = torch.from_numpy(np.asarray(vids_uint8[i:i + bs])).to(device).float()               # [b, T, C, H, W], 0..255
+{
+ "label": "PILOT ONLY",
+ "fvd": {
+  "baseline_10000_true": 32.79807235758388,
+  "baseline_10000_shuf": 41.634787922697825,
+  "B_distance_10000_true": 33.70004732674955,
+  "B_distance_10000_shuf": 41.42551757054825,
+  "B_uniform_10000_true": 33.5360288502335,
+  "B_uniform_10000_shuf": 42.679472124842555,
+  "real_split_half": 149.33656901815476
+ },
+ "fvd_true_boot_ci95": {
+  "baseline_10000_true": [
+   43.92946632380649,
+   50.736886225459585
+  ],
+  "B_distance_10000_true": [
+   44.95028262259013,
+   51.848817726376716
+  ],
+  "B_uniform_10000_true": [
+   44.94952022091278,
+   52.17462476875463
+  ]
+ },
+ "differences_true": {
+  "B_distance-baseline": {
+   "point": 0.9019749691656713,
+   "boot_mean": 1.0565764651269247,
+   "ci95": [
+    -1.4138309729233243,
+    3.470069352882107
+   ],
+   "excludes_0": false
+  },
+  "B_distance-B_uniform": {
+   "point": 0.1640184765160484,
+   "boot_mean": -0.09070542731970399,
+   "ci95": [
+    -2.925391462365616,
+    2.6132224682585217
+   ],
+   "excludes_0": false
+  },
+  "B_uniform-baseline": {
+   "point": 0.7379564926496229,
+   "boot_mean": 1.147281892446629,
+   "ci95": [
+    -1.4179516456030057,
+    3.9469110801326392
+   ],
+   "excludes_0": false
+  }
+ },
+ "fast_vs_repo_formula_absdiff": {
+  "baseline_10000_true": 6.895533033457468e-10,
+  "baseline_10000_shuf": 1.21141852105211e-09,
+  "B_distance_10000_true": 2.44078535160952e-10,
+  "B_distance_10000_shuf": 2.3059953946358291e-10,
+  "B_uniform_10000_true": 2.1862689436602523e-10,
+  "B_uniform_10000_shuf": 5.258655733086925e-10
+ },
+ "n_clips": 1000,
+ "n_boot": 10000,
+ "boot_seed": 0,
+ "frames": 16,
+ "i3d": {
+  "path": "pretrained_models/i3d/i3d_torchscript.pt",
+  "source": "README link (dropbox ge9e5ujwgetktms)",
+  "sha256": "bec6519f66ea534e953026b4ae2c65553c17bf105611c746d904657e5860a5e2",
+  "kwargs": {
+   "rescale": true,
+   "resize": true,
+   "return_features": true
+  }
+ },
+ "note": "generated videos quantised to uint8 before I3D; real clips are native uint8"
+}

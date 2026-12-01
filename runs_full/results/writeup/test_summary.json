@@ -1,0 +1,42 @@
+{
+ "test_means": {
+  "official_act_cond": {
+   "ce_all": 2.0827,
+   "ce_top20": 2.1498,
+   "ce_rest": 2.0659,
+   "psnr_true": 21.6392,
+   "lpips_true": 0.0696,
+   "fvd_true": 80.3473
+  },
+  "Aprime_aug_100000": {
+   "ce_all": 2.1262,
+   "ce_top20": 2.4603,
+   "ce_rest": 2.0427,
+   "psnr_true": 21.2358,
+   "lpips_true": 0.0746,
+   "fvd_true": 81.0229
+  },
+  "baseline_aug_100000": {
+   "ce_all": 2.0675,
+   "ce_top20": 2.5087,
+   "ce_rest": 1.9572,
+   "psnr_true": 21.7164,
+   "lpips_true": 0.0691,
+   "fvd_true": 78.7999
+  },
+  "Aprime_own_100000": {
+   "ce_all": 2.6874,
+   "ce_top20": 3.3583,
+   "ce_rest": 2.5197,
+   "psnr_true": 21.0065,
+   "lpips_true": 0.0761,
+   "fvd_true": 82.2348
+  }
+ },
+ "test_aprime_own": {
+  "ce_all": 2.6874,
+  "psnr_true": 21.0065,
+  "lpips_true": 0.0761,
+  "fvd_true": 82.2349
+ }
+}

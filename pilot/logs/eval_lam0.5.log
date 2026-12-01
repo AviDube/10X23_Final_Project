@@ -1,0 +1,59 @@
+{
+ "loss_top20": 3.2244742398262023,
+ "loss_rest": 2.240390218257904,
+ "loss_all": 2.437207027816772,
+ "gain_all": -0.39717508345445,
+ "gain_top20": 0.2848570800808569,
+ "shuf_gap_all": 0.7907952730178833,
+ "shuf_gap_top20": 1.966477643251419,
+ "name": "weighted_lam0.5_2500",
+ "ckpt": "pilot/runs/weighted_lam0.5/ckpt_2500",
+ "n_eval": 1000,
+ "n_gen": 0,
+ "lpips_impl": "pip lpips 0.1.4 vgg",
+ "gen_seed": 0,
+ "eval_subset_seed": 0,
+ "shuffle_perm_seed": 0
+}
+{
+ "loss_top20": 2.9350215061505636,
+ "loss_rest": 2.1299680458704633,
+ "loss_all": 2.2909787378946938,
+ "gain_all": -0.25094680021802585,
+ "gain_top20": 0.5743098095407088,
+ "shuf_gap_all": 0.9646165012836456,
+ "shuf_gap_top20": 2.1965670709411302,
+ "name": "weighted_lam0.5_5000",
+ "ckpt": "pilot/runs/weighted_lam0.5/ckpt_5000",
+ "n_eval": 1000,
+ "n_gen": 0,
+ "lpips_impl": "pip lpips 0.1.4 vgg",
+ "gen_seed": 0,
+ "eval_subset_seed": 0,
+ "shuffle_perm_seed": 0
+}
+/home/avid/gen_air/venv/lib/python3.10/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/avid/gen_air/venv/lib/python3.10/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+{
+ "loss_top20": 2.7780332123438516,
+ "loss_rest": 2.0475774315198265,
+ "loss_all": 2.193668590291341,
+ "gain_all": -0.1536366486231486,
+ "gain_top20": 0.7312981039136648,
+ "shuf_gap_all": 0.8385583025614421,
+ "shuf_gap_top20": 1.7412590705255666,
+ "psnr_true": 20.671104431152344,
+ "lpips_true": 0.07979222387075424,
+ "psnr_shuf": 16.324541091918945,
+ "lpips_shuf": 0.15158039331436157,
+ "name": "weighted_lam0.5_10000",
+ "ckpt": "pilot/runs/weighted_lam0.5/ckpt_10000",
+ "n_eval": 1000,
+ "n_gen": 200,
+ "lpips_impl": "pip lpips 0.1.4 vgg",
+ "gen_seed": 0,
+ "eval_subset_seed": 0,
+ "shuffle_perm_seed": 0
+}

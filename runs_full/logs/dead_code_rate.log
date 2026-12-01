@@ -1,0 +1,62 @@
+{
+ "label": "FULL RUN step 0 (report only)",
+ "model": "pilot/runs/baseline/ckpt_10000",
+ "n_clips": 200,
+ "clips": "first 200 of eval_pilot.eval_setup() subset (dev)",
+ "sampling": {
+  "do_sample": true,
+  "temperature": 1.0,
+  "top_k": 100,
+  "max_new_tokens": 254
+ },
+ "seed": 0,
+ "n_dead_codes": 5479,
+ "n_used_codes": 2713,
+ "generated": {
+  "overall": 0.0,
+  "per_frame": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "frac_not_dynamics_id": 0.0,
+  "n_tokens": 48000,
+  "n_distinct_dead_codes": 0
+ },
+ "real_dev_tokens": {
+  "overall": 0.0,
+  "per_frame": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "frac_not_dynamics_id": 0.0,
+  "n_tokens": 48000,
+  "n_distinct_dead_codes": 0
+ },
+ "check_prompt_equal": true
+}

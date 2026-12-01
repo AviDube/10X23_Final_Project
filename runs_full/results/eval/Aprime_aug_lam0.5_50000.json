@@ -1,0 +1,16 @@
+{
+ "loss_top20": 2.6301208241780603,
+ "loss_rest": 1.9631612958113351,
+ "loss_all": 2.0965531926472987,
+ "gain_all": -0.05652125982741515,
+ "gain_top20": 0.8792104879568021,
+ "shuf_gap_all": 0.7516625532825788,
+ "shuf_gap_top20": 1.6898188277184962,
+ "label": "FULL RUN",
+ "name": "Aprime_aug_lam0.5_50000",
+ "run": "Aprime_aug_lam0.5",
+ "step": 50000,
+ "n_eval": 1000,
+ "eval_subset_seed": 0,
+ "shuffle_perm_seed": 0
+}

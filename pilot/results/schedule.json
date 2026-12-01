@@ -1,0 +1,11 @@
+{
+ "steps": 10000,
+ "save_at": [
+  2500,
+  5000,
+  10000
+ ],
+ "projected_hours_3x10k": 2.8620400914439452,
+ "projected_hours_chosen": 2.8620400914439452,
+ "reduced": false
+}

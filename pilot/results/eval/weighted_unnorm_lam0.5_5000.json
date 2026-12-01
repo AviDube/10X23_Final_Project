@@ -1,0 +1,17 @@
+{
+ "loss_top20": 2.9329439045588175,
+ "loss_rest": 2.127825913349788,
+ "loss_all": 2.288849514134725,
+ "gain_all": -0.2488175736039877,
+ "gain_top20": 0.5763874144454796,
+ "shuf_gap_all": 0.9666909917831422,
+ "shuf_gap_top20": 2.182328549762567,
+ "name": "weighted_unnorm_lam0.5_5000",
+ "ckpt": "pilot/runs/weighted_unnorm_lam0.5/ckpt_5000",
+ "n_eval": 1000,
+ "n_gen": 0,
+ "lpips_impl": "pip lpips 0.1.4 vgg",
+ "gen_seed": 0,
+ "eval_subset_seed": 0,
+ "shuffle_perm_seed": 0
+}

@@ -1,0 +1,39 @@
+aug0: 48000/616515 windows, 326s, eta 3867s
+aug0: 96000/616515 windows, 646s, eta 3505s
+aug0: 144000/616515 windows, 966s, eta 3171s
+aug0: 192000/616515 windows, 1287s, eta 2845s
+aug0: 240000/616515 windows, 1607s, eta 2521s
+aug0: 288000/616515 windows, 1927s, eta 2198s
+aug0: 336000/616515 windows, 2248s, eta 1876s
+aug0: 384000/616515 windows, 2568s, eta 1555s
+aug0: 432000/616515 windows, 2888s, eta 1234s
+aug0: 480000/616515 windows, 3209s, eta 913s
+aug0: 528000/616515 windows, 3529s, eta 592s
+aug0: 576000/616515 windows, 3850s, eta 271s
+aug0 done in 4120s
+aug1: 48000/616515 windows, 326s, eta 3856s
+aug1: 96000/616515 windows, 646s, eta 3502s
+aug1: 144000/616515 windows, 966s, eta 3170s
+aug1: 192000/616515 windows, 1287s, eta 2846s
+aug1: 240000/616515 windows, 1608s, eta 2522s
+aug1: 288000/616515 windows, 1928s, eta 2200s
+aug1: 336000/616515 windows, 2249s, eta 1878s
+aug1: 384000/616515 windows, 2569s, eta 1556s
+aug1: 432000/616515 windows, 2890s, eta 1234s
+aug1: 480000/616515 windows, 3210s, eta 913s
+aug1: 528000/616515 windows, 3531s, eta 592s
+aug1: 576000/616515 windows, 3851s, eta 271s
+aug1 done in 4122s
+aug2: 48000/616515 windows, 324s, eta 3841s
+aug2: 96000/616515 windows, 645s, eta 3495s
+aug2: 144000/616515 windows, 965s, eta 3167s
+aug2: 192000/616515 windows, 1286s, eta 2842s
+aug2: 240000/616515 windows, 1606s, eta 2519s
+aug2: 288000/616515 windows, 1926s, eta 2197s
+aug2: 336000/616515 windows, 2247s, eta 1876s
+aug2: 384000/616515 windows, 2568s, eta 1555s
+aug2: 432000/616515 windows, 2888s, eta 1234s
+aug2: 480000/616515 windows, 3209s, eta 913s
+aug2: 528000/616515 windows, 3530s, eta 592s
+aug2: 576000/616515 windows, 3873s, eta 272s
+aug2 done in 4162s

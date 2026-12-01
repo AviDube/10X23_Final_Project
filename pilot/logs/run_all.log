@@ -1,0 +1,40 @@
+[2026-11-17 01:22:34] cache ready
+[2026-11-17 01:22:34] START compute_g: pilot/compute_g.py
+[2026-11-17 01:55:32] END compute_g: rc=0 in 33.0 min
+[2026-11-17 01:55:32] free disk: 107.7 GB
+[2026-11-17 01:55:32] START P0_profile_mb64: pilot/train_pilot.py --run baseline --profile --steps 200 --micro_batch 64
+[2026-11-17 01:55:38] END P0_profile_mb64: rc=1 in 0.1 min
+[2026-11-17 01:55:38] P0 micro-batch 64 failed (OOM?)
+[2026-11-17 01:55:38] START P0_profile_mb32: pilot/train_pilot.py --run baseline --profile --steps 200 --micro_batch 32
+[2026-11-17 01:56:52] END P0_profile_mb32: rc=0 in 1.2 min
+[2026-11-17 01:56:52] P0: {"micro_batch": 32, "grad_accum": 2, "steps": 200, "step_time": 0.3434448109732734, "step_time_std": 0.00042248287062213093, "tokens_per_s": 95223.45062463325, "peak_mem_allocated_gb": 17.705327616, "peak_mem_reserved_gb": 20.105396224, "hours_per_10k_steps": 0.9540133638146483, "hours_full_100k_run": 9.540133638146484, "gpu": "NVIDIA GeForce RTX 5090"}
+[2026-11-17 01:56:52] schedule: {"steps": 10000, "save_at": [2500, 5000, 10000], "projected_hours_3x10k": 2.8620400914439452, "projected_hours_chosen": 2.8620400914439452, "reduced": false}
+[2026-11-17 01:56:52] START eval_step0: pilot/eval_pilot.py --name step0
+[2026-11-17 01:57:39] END eval_step0: rc=0 in 0.8 min
+[2026-11-17 01:57:39] START train_baseline: pilot/train_pilot.py --run baseline --steps 10000 --save_at 2500,5000,10000
+[2026-11-17 02:55:03] END train_baseline: rc=0 in 57.4 min
+[2026-11-17 02:55:03] START eval_baseline_2500: pilot/eval_pilot.py --name baseline_2500 --ckpt /home/avid/gen_air/iVideoGPT/pilot/runs/baseline/ckpt_2500 --no_gen
+[2026-11-17 02:55:15] END eval_baseline_2500: rc=0 in 0.2 min
+[2026-11-17 02:55:15] START eval_baseline_5000: pilot/eval_pilot.py --name baseline_5000 --ckpt /home/avid/gen_air/iVideoGPT/pilot/runs/baseline/ckpt_5000 --no_gen
+[2026-11-17 02:55:28] END eval_baseline_5000: rc=0 in 0.2 min
+[2026-11-17 02:55:28] START eval_baseline_10000: pilot/eval_pilot.py --name baseline_10000 --ckpt /home/avid/gen_air/iVideoGPT/pilot/runs/baseline/ckpt_10000
+[2026-11-17 02:56:15] END eval_baseline_10000: rc=0 in 0.8 min
+[2026-11-17 02:56:15] START train_weighted: pilot/train_pilot.py --run weighted --steps 10000 --save_at 2500,5000,10000
+[2026-11-17 03:53:39] END train_weighted: rc=0 in 57.4 min
+[2026-11-17 03:53:39] START eval_weighted_2500: pilot/eval_pilot.py --name weighted_2500 --ckpt /home/avid/gen_air/iVideoGPT/pilot/runs/weighted/ckpt_2500 --no_gen
+[2026-11-17 03:53:52] END eval_weighted_2500: rc=0 in 0.2 min
+[2026-11-17 03:53:52] START eval_weighted_5000: pilot/eval_pilot.py --name weighted_5000 --ckpt /home/avid/gen_air/iVideoGPT/pilot/runs/weighted/ckpt_5000 --no_gen
+[2026-11-17 03:54:05] END eval_weighted_5000: rc=0 in 0.2 min
+[2026-11-17 03:54:05] START eval_weighted_10000: pilot/eval_pilot.py --name weighted_10000 --ckpt /home/avid/gen_air/iVideoGPT/pilot/runs/weighted/ckpt_10000
+[2026-11-17 03:54:52] END eval_weighted_10000: rc=0 in 0.8 min
+[2026-11-17 03:54:52] START train_shuffled: pilot/train_pilot.py --run shuffled --steps 10000 --save_at 2500,5000,10000
+[2026-11-17 04:52:17] END train_shuffled: rc=0 in 57.4 min
+[2026-11-17 04:52:17] START eval_shuffled_2500: pilot/eval_pilot.py --name shuffled_2500 --ckpt /home/avid/gen_air/iVideoGPT/pilot/runs/shuffled/ckpt_2500 --no_gen
+[2026-11-17 04:52:30] END eval_shuffled_2500: rc=0 in 0.2 min
+[2026-11-17 04:52:30] START eval_shuffled_5000: pilot/eval_pilot.py --name shuffled_5000 --ckpt /home/avid/gen_air/iVideoGPT/pilot/runs/shuffled/ckpt_5000 --no_gen
+[2026-11-17 04:52:42] END eval_shuffled_5000: rc=0 in 0.2 min
+[2026-11-17 04:52:42] START eval_shuffled_10000: pilot/eval_pilot.py --name shuffled_10000 --ckpt /home/avid/gen_air/iVideoGPT/pilot/runs/shuffled/ckpt_10000
+[2026-11-17 04:53:29] END eval_shuffled_10000: rc=0 in 0.8 min
+[2026-11-17 04:53:29] START analyze: pilot/analyze_pilot.py
+[2026-11-17 04:53:35] END analyze: rc=0 in 0.1 min
+[2026-11-17 04:53:35] ALL DONE. failures: none

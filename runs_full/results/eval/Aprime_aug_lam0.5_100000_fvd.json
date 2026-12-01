@@ -1,0 +1,18 @@
+{
+ "label": "FULL RUN",
+ "fvd_true": 31.614570619775122,
+ "fvd_shuf": 40.11913867557858,
+ "ref_pilot_baseline_10000_true": 32.79807235758388,
+ "ref_pilot_baseline_10000_shuf": 41.634787922697825,
+ "real_features_match_planB": 0.0,
+ "i3d": {
+  "path": "/home/avid/gen_air/iVideoGPT/pretrained_models/i3d/i3d_torchscript.pt",
+  "sha256": "bec6519f66ea534e953026b4ae2c65553c17bf105611c746d904657e5860a5e2",
+  "kwargs": {
+   "rescale": true,
+   "resize": true,
+   "return_features": true
+  }
+ },
+ "note": "generated videos quantised to uint8 before I3D; 1,000 dev clips, 16 frames"
+}

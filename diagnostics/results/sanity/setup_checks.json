@@ -1,0 +1,113 @@
+{
+ "gpu": {
+  "passed": true,
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 5090"
+ },
+ "tokenizer_hash": {
+  "passed": true,
+  "hashes": {
+   "ivideogpt-bair-64-act-cond": "f29ac860b2ab88552d504d94e1aac0c39dcee45ea90856a7f44dc1a7e46dd1ec",
+   "ivideogpt-bair-64-act-free": "f29ac860b2ab88552d504d94e1aac0c39dcee45ea90856a7f44dc1a7e46dd1ec"
+  }
+ },
+ "token_layout": {
+  "seq_len": 511,
+  "expected_seq_len": 511,
+  "separator_positions": [
+   256,
+   273,
+   290,
+   307,
+   324,
+   341,
+   358,
+   375,
+   392,
+   409,
+   426,
+   443,
+   460,
+   477,
+   494
+  ],
+  "expected_separator_positions": [
+   256,
+   273,
+   290,
+   307,
+   324,
+   341,
+   358,
+   375,
+   392,
+   409,
+   426,
+   443,
+   460,
+   477,
+   494
+  ],
+  "context_id_range": [
+   229,
+   8190
+  ],
+  "dynamics_id_range": [
+   8262,
+   16345
+  ],
+  "other_special_ids": [],
+  "label_minus100_positions": [
+   0,
+   256
+  ],
+  "separators_with_loss": [
+   273,
+   290,
+   307,
+   324,
+   341,
+   358,
+   375,
+   392,
+   409,
+   426,
+   443,
+   460,
+   477,
+   494
+  ],
+  "labels_equal_tokens_after_256": true,
+  "video_shape": [
+   16,
+   3,
+   64,
+   64
+  ],
+  "video_range": [
+   0.0,
+   1.0
+  ],
+  "action_shape": [
+   16,
+   4
+  ],
+  "passed": true
+ },
+ "reconstruction": {
+  "mse": [
+   0.004102084320038557,
+   0.002735984046012163
+  ],
+  "psnr": [
+   23.86995416773335,
+   25.628864393894517
+  ],
+  "gifs": [
+   "recon_clip0.gif",
+   "recon_clip1.gif"
+  ],
+  "note": "pass/fail judged visually; PSNR given for reference"
+ }
+}

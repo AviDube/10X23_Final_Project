@@ -1,0 +1,5702 @@
+{
+ "n_clips": 200,
+ "seed": 0,
+ "n_bootstrap": 10000,
+ "lpips_impl": "pip lpips 0.1.4 net=vgg (inputs scaled to [-1,1])",
+ "comparison": "frame f of swapped decode vs frame f of unmodified-token decode",
+ "metrics": {
+  "mse": {
+   "a_nn1": {
+    "mean": 3.6559465507011166e-05,
+    "ci95": [
+     2.8243532771039525e-05,
+     4.686607720794988e-05
+    ]
+   },
+   "b_nn10": {
+    "mean": 8.974386400225853e-05,
+    "ci95": [
+     6.672515844864435e-05,
+     0.00011726214727868365
+    ]
+   },
+   "c_random": {
+    "mean": 0.0014989280908503132,
+    "ci95": [
+     0.001138758021325657,
+     0.0018968840405980244
+    ]
+   },
+   "ratio_a_over_c": {
+    "point": 0.024390406537962525,
+    "ci95": [
+     0.019076225040276385,
+     0.031088097728598402
+    ],
+    "ci_entirely_below_1": true
+   },
+   "ordering_a_lt_b_lt_c": true,
+   "diff_b_minus_a_ci95": [
+    3.6172935661394235e-05,
+    7.236153752900698e-05
+   ],
+   "diff_c_minus_b_ci95": [
+    0.0010663336838302407,
+    0.001793516096823243
+   ]
+  },
+  "lpips": {
+   "a_nn1": {
+    "mean": 0.0005893135815040296,
+    "ci95": [
+     0.0004806165239837697,
+     0.0007094700245493755
+    ]
+   },
+   "b_nn10": {
+    "mean": 0.001148719462403278,
+    "ci95": [
+     0.000918676586713218,
+     0.0014110128292070384
+    ]
+   },
+   "c_random": {
+    "mean": 0.016260185571591135,
+    "ci95": [
+     0.013101499197688098,
+     0.019673621240712237
+    ]
+   },
+   "ratio_a_over_c": {
+    "point": 0.036242734064096074,
+    "ci95": [
+     0.029270587000233494,
+     0.04505941595730594
+    ],
+    "ci_entirely_below_1": true
+   },
+   "ordering_a_lt_b_lt_c": true,
+   "diff_b_minus_a_ci95": [
+    0.00039007125108969377,
+    0.000743532140692082
+   ],
+   "diff_c_minus_b_ci95": [
+    0.012119176914297895,
+    0.018394166007465854
+   ]
+  }
+ },
+ "other_frames_unchanged": {
+  "max_abs_pixel_diff": 3.5762786865234375e-07,
+  "passed": true
+ },
+ "codebook_l2_means": {
+  "a_nn1": 0.5047558197379112,
+  "b_nn10": 0.7341641144454479,
+  "c_random": 4.424323055446148
+ },
+ "plan_B": "go",
+ "plan_B_basis": "LPIPS ratio (a)/(c) 95% CI entirely below 1 (MSE ratio reported alongside)",
+ "per_clip": [
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_28211.npz",
+   "frame": 8,
+   "cell": 13,
+   "orig_code": 6422,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 6329,
+    "codebook_l2": 0.20858699083328247,
+    "mse": 4.4571561375050806e-07,
+    "lpips": 1.3078213669359684e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4119,
+    "codebook_l2": 0.2700473368167877,
+    "mse": 4.4737834059560555e-07,
+    "lpips": 1.4114876648818608e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3250,
+    "codebook_l2": 3.0200934410095215,
+    "mse": 2.3879436412244104e-05,
+    "lpips": 0.0009300674428232014,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_34915.npz",
+   "frame": 14,
+   "cell": 9,
+   "orig_code": 264,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1568,
+    "codebook_l2": 0.9616141319274902,
+    "mse": 0.00016030838014557958,
+    "lpips": 0.0032193074002861977,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5906,
+    "codebook_l2": 1.1454299688339233,
+    "mse": 0.00027832144405692816,
+    "lpips": 0.004644167143851519,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 7531,
+    "codebook_l2": 2.6610443592071533,
+    "mse": 0.0007977549685165286,
+    "lpips": 0.01452905684709549,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_12948.npz",
+   "frame": 4,
+   "cell": 14,
+   "orig_code": 3464,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7300,
+    "codebook_l2": 0.312997043132782,
+    "mse": 2.7065268568549072e-06,
+    "lpips": 6.632719305343926e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5954,
+    "codebook_l2": 0.4289177656173706,
+    "mse": 2.120500084856758e-06,
+    "lpips": 6.098568701418117e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1656,
+    "codebook_l2": 11.1822509765625,
+    "mse": 0.0012191666755825281,
+    "lpips": 0.01233080867677927,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_18699.npz",
+   "frame": 11,
+   "cell": 10,
+   "orig_code": 1351,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 2233,
+    "codebook_l2": 1.1099834442138672,
+    "mse": 1.5707031707279384e-05,
+    "lpips": 0.0003603504446800798,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1937,
+    "codebook_l2": 1.798827052116394,
+    "mse": 0.00019069225527346134,
+    "lpips": 0.002414021175354719,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2809,
+    "codebook_l2": 9.554701805114746,
+    "mse": 0.004272800870239735,
+    "lpips": 0.052127234637737274,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_04474.npz",
+   "frame": 2,
+   "cell": 9,
+   "orig_code": 3991,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 4119,
+    "codebook_l2": 0.33928626775741577,
+    "mse": 2.4605590169812785e-06,
+    "lpips": 9.62495687417686e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5458,
+    "codebook_l2": 0.43545928597450256,
+    "mse": 2.927199147961801e-06,
+    "lpips": 0.0001291864027734846,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 7683,
+    "codebook_l2": 3.214179515838623,
+    "mse": 0.0001464424713049084,
+    "lpips": 0.003762101987376809,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_00786.npz",
+   "frame": 5,
+   "cell": 7,
+   "orig_code": 1943,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 839,
+    "codebook_l2": 0.2508302330970764,
+    "mse": 2.9356160666793585e-06,
+    "lpips": 5.383191819419153e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5859,
+    "codebook_l2": 0.3371637761592865,
+    "mse": 4.601190994435456e-06,
+    "lpips": 7.556207128800452e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 8066,
+    "codebook_l2": 1.2624192237854004,
+    "mse": 6.45295949652791e-05,
+    "lpips": 0.0016948999837040901,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_20664.npz",
+   "frame": 10,
+   "cell": 0,
+   "orig_code": 6730,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 5690,
+    "codebook_l2": 0.7212771773338318,
+    "mse": 0.0001178139791591093,
+    "lpips": 0.001773207914084196,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1735,
+    "codebook_l2": 1.6148316860198975,
+    "mse": 0.0006707703578285873,
+    "lpips": 0.007580906618386507,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 776,
+    "codebook_l2": 8.582011222839355,
+    "mse": 0.006056578364223242,
+    "lpips": 0.039071351289749146,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_04968.npz",
+   "frame": 8,
+   "cell": 1,
+   "orig_code": 2601,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 4123,
+    "codebook_l2": 0.43035614490509033,
+    "mse": 2.287190727656707e-05,
+    "lpips": 0.0003411966608837247,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5954,
+    "codebook_l2": 0.4964780807495117,
+    "mse": 3.9566511986777186e-05,
+    "lpips": 0.0005792418960481882,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1191,
+    "codebook_l2": 9.244659423828125,
+    "mse": 0.0020421796943992376,
+    "lpips": 0.020495012402534485,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_08100.npz",
+   "frame": 2,
+   "cell": 11,
+   "orig_code": 4843,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1783,
+    "codebook_l2": 0.3315081000328064,
+    "mse": 3.7467195852514124e-06,
+    "lpips": 0.00010690585622796789,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4019,
+    "codebook_l2": 0.4069114625453949,
+    "mse": 5.105802756588673e-06,
+    "lpips": 0.00012658485502470285,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 40,
+    "codebook_l2": 2.656744956970215,
+    "mse": 7.490311691071838e-05,
+    "lpips": 0.0016764722531661391,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_29752.npz",
+   "frame": 9,
+   "cell": 10,
+   "orig_code": 6267,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 1435,
+    "codebook_l2": 0.7137422561645508,
+    "mse": 0.0001164433779194951,
+    "lpips": 0.0040163518860936165,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6219,
+    "codebook_l2": 0.9064772725105286,
+    "mse": 0.00018927156634163111,
+    "lpips": 0.0033010710030794144,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 7658,
+    "codebook_l2": 1.9890068769454956,
+    "mse": 0.00027921071159653366,
+    "lpips": 0.006261441856622696,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_23027.npz",
+   "frame": 8,
+   "cell": 9,
+   "orig_code": 2511,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 4196,
+    "codebook_l2": 0.5823563933372498,
+    "mse": 5.358284033718519e-05,
+    "lpips": 0.000745411729440093,
+    "other_frames_max_abs_diff": 1.7881393432617188e-07
+   },
+   "b_nn10": {
+    "code": 2532,
+    "codebook_l2": 0.6845776438713074,
+    "mse": 7.457983156200498e-05,
+    "lpips": 0.0009355706861242652,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2645,
+    "codebook_l2": 5.282368183135986,
+    "mse": 0.0008761170320212841,
+    "lpips": 0.013110779225826263,
+    "other_frames_max_abs_diff": 1.7881393432617188e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_02906.npz",
+   "frame": 13,
+   "cell": 1,
+   "orig_code": 6730,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 5690,
+    "codebook_l2": 0.7212771773338318,
+    "mse": 0.0001689592027105391,
+    "lpips": 0.0011089830659329891,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1735,
+    "codebook_l2": 1.6148316860198975,
+    "mse": 8.16428946563974e-05,
+    "lpips": 0.001390789169818163,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4348,
+    "codebook_l2": 8.582123756408691,
+    "mse": 0.00790333654731512,
+    "lpips": 0.04330138862133026,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_22135.npz",
+   "frame": 9,
+   "cell": 13,
+   "orig_code": 6003,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 7899,
+    "codebook_l2": 0.18041843175888062,
+    "mse": 6.750012175871234e-07,
+    "lpips": 1.839155265770387e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1398,
+    "codebook_l2": 0.25408270955085754,
+    "mse": 8.489354286211892e-07,
+    "lpips": 2.307599970663432e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 8116,
+    "codebook_l2": 4.06074333190918,
+    "mse": 8.571533544454724e-05,
+    "lpips": 0.003070866223424673,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_30860.npz",
+   "frame": 13,
+   "cell": 12,
+   "orig_code": 5458,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 6422,
+    "codebook_l2": 0.2492932826280594,
+    "mse": 6.52694780001184e-07,
+    "lpips": 2.1509869839064777e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7865,
+    "codebook_l2": 0.3216480314731598,
+    "mse": 1.156088160314539e-06,
+    "lpips": 2.9486356652341783e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6872,
+    "codebook_l2": 3.0245964527130127,
+    "mse": 0.00010050756827695295,
+    "lpips": 0.0024695401079952717,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_29785.npz",
+   "frame": 14,
+   "cell": 8,
+   "orig_code": 6693,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 490,
+    "codebook_l2": 0.2595011591911316,
+    "mse": 4.827342650060018e-07,
+    "lpips": 4.070507930009626e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2108,
+    "codebook_l2": 0.3260651230812073,
+    "mse": 1.0283214351147762e-06,
+    "lpips": 6.855162064312026e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2168,
+    "codebook_l2": 2.9864156246185303,
+    "mse": 4.314963734941557e-05,
+    "lpips": 0.0014717355370521545,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_02086.npz",
+   "frame": 1,
+   "cell": 4,
+   "orig_code": 4032,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5205,
+    "codebook_l2": 0.23701314628124237,
+    "mse": 8.261436050815973e-06,
+    "lpips": 0.00020476087229326367,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6422,
+    "codebook_l2": 0.3039886951446533,
+    "mse": 8.327519026352093e-06,
+    "lpips": 0.0001417236780980602,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3058,
+    "codebook_l2": 2.8854808807373047,
+    "mse": 0.00035414070589467883,
+    "lpips": 0.004383421503007412,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_08513.npz",
+   "frame": 1,
+   "cell": 13,
+   "orig_code": 976,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5952,
+    "codebook_l2": 0.42170995473861694,
+    "mse": 4.683876341005089e-06,
+    "lpips": 0.00017632270464673638,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2983,
+    "codebook_l2": 0.5015805959701538,
+    "mse": 8.281273039756343e-06,
+    "lpips": 0.0002330107963643968,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6805,
+    "codebook_l2": 4.516685962677002,
+    "mse": 0.000415087619330734,
+    "lpips": 0.00973558984696865,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_42601.npz",
+   "frame": 7,
+   "cell": 8,
+   "orig_code": 7289,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1331,
+    "codebook_l2": 0.5725650787353516,
+    "mse": 9.942842734744772e-05,
+    "lpips": 0.0015400075353682041,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6714,
+    "codebook_l2": 0.661079466342926,
+    "mse": 4.837798769585788e-05,
+    "lpips": 0.0007907166727818549,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4051,
+    "codebook_l2": 2.129682779312134,
+    "mse": 0.000330511451466009,
+    "lpips": 0.0035991996992379427,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_26902.npz",
+   "frame": 7,
+   "cell": 15,
+   "orig_code": 6364,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5570,
+    "codebook_l2": 0.17828084528446198,
+    "mse": 6.725785510752758e-07,
+    "lpips": 1.427449933544267e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 830,
+    "codebook_l2": 0.23067761957645416,
+    "mse": 5.027766292187152e-07,
+    "lpips": 1.0910897799476516e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1418,
+    "codebook_l2": 3.8179070949554443,
+    "mse": 3.6075824027648196e-05,
+    "lpips": 0.0015195488231256604,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_15847.npz",
+   "frame": 8,
+   "cell": 4,
+   "orig_code": 5219,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 490,
+    "codebook_l2": 0.23632611334323883,
+    "mse": 6.698743959532294e-07,
+    "lpips": 1.7462647520005703e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5458,
+    "codebook_l2": 0.2966066598892212,
+    "mse": 1.012397092381434e-06,
+    "lpips": 3.106985968770459e-05,
+    "other_frames_max_abs_diff": 1.7881393432617188e-07
+   },
+   "c_random": {
+    "code": 7711,
+    "codebook_l2": 1.7229220867156982,
+    "mse": 1.733515273372177e-05,
+    "lpips": 0.0004233016225043684,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_29540.npz",
+   "frame": 11,
+   "cell": 5,
+   "orig_code": 5435,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5676,
+    "codebook_l2": 0.8180411458015442,
+    "mse": 5.353493907023221e-05,
+    "lpips": 0.001144456909969449,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3678,
+    "codebook_l2": 0.9985359907150269,
+    "mse": 6.710508023388684e-05,
+    "lpips": 0.001328260637819767,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4803,
+    "codebook_l2": 2.914036512374878,
+    "mse": 0.0011350574204698205,
+    "lpips": 0.017590826377272606,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_31917.npz",
+   "frame": 4,
+   "cell": 12,
+   "orig_code": 6329,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6364,
+    "codebook_l2": 0.19673311710357666,
+    "mse": 3.196484499312646e-07,
+    "lpips": 1.8519134755479172e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2629,
+    "codebook_l2": 0.25808238983154297,
+    "mse": 6.21962044533575e-07,
+    "lpips": 1.5312569303205237e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6361,
+    "codebook_l2": 4.475348949432373,
+    "mse": 3.3297023037448525e-05,
+    "lpips": 0.0006257458589971066,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_20805.npz",
+   "frame": 2,
+   "cell": 2,
+   "orig_code": 3619,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 5810,
+    "codebook_l2": 0.6052765846252441,
+    "mse": 8.493693712807726e-06,
+    "lpips": 0.000559534237254411,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 844,
+    "codebook_l2": 0.7588651180267334,
+    "mse": 2.7835780201712623e-05,
+    "lpips": 0.0009166311356239021,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 7851,
+    "codebook_l2": 3.6443424224853516,
+    "mse": 0.001138273160904646,
+    "lpips": 0.016502412036061287,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_26539.npz",
+   "frame": 10,
+   "cell": 5,
+   "orig_code": 6624,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 3464,
+    "codebook_l2": 0.35267430543899536,
+    "mse": 4.322902896092273e-06,
+    "lpips": 9.04719636309892e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3712,
+    "codebook_l2": 0.4676082730293274,
+    "mse": 3.4692293411353603e-06,
+    "lpips": 9.307526488555595e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5007,
+    "codebook_l2": 3.4625120162963867,
+    "mse": 0.00033031770726665854,
+    "lpips": 0.004455589689314365,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_38022.npz",
+   "frame": 5,
+   "cell": 6,
+   "orig_code": 2676,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 2163,
+    "codebook_l2": 0.677419126033783,
+    "mse": 2.0708603187813424e-05,
+    "lpips": 0.00039014185313135386,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4816,
+    "codebook_l2": 0.8273208141326904,
+    "mse": 1.320019055128796e-05,
+    "lpips": 0.0004961879458278418,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5869,
+    "codebook_l2": 2.591240167617798,
+    "mse": 0.0002408598957117647,
+    "lpips": 0.004374349024146795,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_09836.npz",
+   "frame": 13,
+   "cell": 11,
+   "orig_code": 4024,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 5592,
+    "codebook_l2": 0.7020323276519775,
+    "mse": 5.800190774607472e-05,
+    "lpips": 0.0014384327223524451,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5548,
+    "codebook_l2": 0.8027824759483337,
+    "mse": 4.3567906686803326e-05,
+    "lpips": 0.00099237821996212,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 7035,
+    "codebook_l2": 2.3152947425842285,
+    "mse": 0.00019415837596170604,
+    "lpips": 0.004962761886417866,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_28337.npz",
+   "frame": 0,
+   "cell": 12,
+   "orig_code": 6058,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 3012,
+    "codebook_l2": 0.22601673007011414,
+    "mse": 1.7347754237562185e-06,
+    "lpips": 5.009664164390415e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5273,
+    "codebook_l2": 0.3139067590236664,
+    "mse": 6.546451004396658e-06,
+    "lpips": 0.00011408172576921061,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 8032,
+    "codebook_l2": 4.1847100257873535,
+    "mse": 0.00032809816184453666,
+    "lpips": 0.005264206789433956,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_37972.npz",
+   "frame": 10,
+   "cell": 12,
+   "orig_code": 89,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5833,
+    "codebook_l2": 0.35384055972099304,
+    "mse": 2.461985332047334e-06,
+    "lpips": 3.012988599948585e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3938,
+    "codebook_l2": 0.4112487733364105,
+    "mse": 1.7085619674617192e-06,
+    "lpips": 3.6698984331451356e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4397,
+    "codebook_l2": 5.161701679229736,
+    "mse": 0.0001937694614753127,
+    "lpips": 0.003521483391523361,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_00918.npz",
+   "frame": 10,
+   "cell": 7,
+   "orig_code": 7356,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 8032,
+    "codebook_l2": 0.8833778500556946,
+    "mse": 0.00013724318705499172,
+    "lpips": 0.002025035209953785,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5025,
+    "codebook_l2": 1.148716688156128,
+    "mse": 0.00012397998943924904,
+    "lpips": 0.0018025042954832315,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4706,
+    "codebook_l2": 2.3754501342773438,
+    "mse": 0.0007677954854443669,
+    "lpips": 0.008099724538624287,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_36444.npz",
+   "frame": 4,
+   "cell": 9,
+   "orig_code": 2960,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 6329,
+    "codebook_l2": 0.2541671693325043,
+    "mse": 8.250755172412028e-07,
+    "lpips": 6.253582250792533e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2108,
+    "codebook_l2": 0.31516653299331665,
+    "mse": 1.6329635172951384e-06,
+    "lpips": 6.863001908641309e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5478,
+    "codebook_l2": 3.397808790206909,
+    "mse": 9.033852256834507e-05,
+    "lpips": 0.003674512729048729,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_17643.npz",
+   "frame": 1,
+   "cell": 9,
+   "orig_code": 6624,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 3464,
+    "codebook_l2": 0.35267430543899536,
+    "mse": 3.197957994416356e-06,
+    "lpips": 9.279036021325737e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3712,
+    "codebook_l2": 0.4676082730293274,
+    "mse": 4.1099792724708095e-06,
+    "lpips": 0.00017476288485340774,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 8055,
+    "codebook_l2": 3.462520122528076,
+    "mse": 0.000297482154564932,
+    "lpips": 0.006536610424518585,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_25761.npz",
+   "frame": 4,
+   "cell": 12,
+   "orig_code": 4119,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6422,
+    "codebook_l2": 0.2700473368167877,
+    "mse": 9.065897188520466e-07,
+    "lpips": 3.504120104480535e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3991,
+    "codebook_l2": 0.33928626775741577,
+    "mse": 2.369089543208247e-06,
+    "lpips": 6.655869219684973e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3696,
+    "codebook_l2": 3.0484120845794678,
+    "mse": 9.146881347987801e-05,
+    "lpips": 0.0017283507622778416,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_27248.npz",
+   "frame": 5,
+   "cell": 2,
+   "orig_code": 1794,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1035,
+    "codebook_l2": 0.5999082922935486,
+    "mse": 6.537834269693121e-05,
+    "lpips": 0.0008485069847665727,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7663,
+    "codebook_l2": 1.1135553121566772,
+    "mse": 0.00021855450177099556,
+    "lpips": 0.0027424334548413754,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6857,
+    "codebook_l2": 5.825530052185059,
+    "mse": 0.00216311844997108,
+    "lpips": 0.03401324152946472,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_38356.npz",
+   "frame": 14,
+   "cell": 5,
+   "orig_code": 1937,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7881,
+    "codebook_l2": 0.9756401777267456,
+    "mse": 2.4779035811661743e-05,
+    "lpips": 0.0006201475043781102,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 128,
+    "codebook_l2": 1.3437727689743042,
+    "mse": 6.605053204111755e-05,
+    "lpips": 0.001346386969089508,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2275,
+    "codebook_l2": 6.997429847717285,
+    "mse": 0.0034524663351476192,
+    "lpips": 0.045265838503837585,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_28001.npz",
+   "frame": 13,
+   "cell": 11,
+   "orig_code": 6954,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 4754,
+    "codebook_l2": 0.8264032602310181,
+    "mse": 0.00013450902770273387,
+    "lpips": 0.002016992773860693,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1077,
+    "codebook_l2": 1.0158450603485107,
+    "mse": 5.366239929571748e-05,
+    "lpips": 0.0009203880908899009,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6375,
+    "codebook_l2": 1.8076519966125488,
+    "mse": 0.00028734965599142015,
+    "lpips": 0.004861529916524887,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_11897.npz",
+   "frame": 3,
+   "cell": 3,
+   "orig_code": 7618,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 379,
+    "codebook_l2": 0.8117766380310059,
+    "mse": 2.788714482448995e-05,
+    "lpips": 0.00040350190829485655,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7078,
+    "codebook_l2": 1.7728394269943237,
+    "mse": 0.0002775467582978308,
+    "lpips": 0.0038449978455901146,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 914,
+    "codebook_l2": 3.5819385051727295,
+    "mse": 0.0012775938957929611,
+    "lpips": 0.011411350220441818,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_19487.npz",
+   "frame": 7,
+   "cell": 4,
+   "orig_code": 5570,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 241,
+    "codebook_l2": 0.15642081201076508,
+    "mse": 5.667313871526858e-07,
+    "lpips": 7.086242021614453e-06,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6681,
+    "codebook_l2": 0.2136865109205246,
+    "mse": 3.3538308343850076e-06,
+    "lpips": 4.534924664767459e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 7278,
+    "codebook_l2": 2.8238019943237305,
+    "mse": 0.00014289245882537216,
+    "lpips": 0.0018651166465133429,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_20971.npz",
+   "frame": 8,
+   "cell": 15,
+   "orig_code": 5013,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 89,
+    "codebook_l2": 0.5085209608078003,
+    "mse": 8.304582479468081e-06,
+    "lpips": 0.00017761634080670774,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6364,
+    "codebook_l2": 0.6041821241378784,
+    "mse": 2.6407657060190104e-05,
+    "lpips": 0.0013790561351925135,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2785,
+    "codebook_l2": 3.3082120418548584,
+    "mse": 0.00036871107295155525,
+    "lpips": 0.008739219978451729,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_28138.npz",
+   "frame": 13,
+   "cell": 3,
+   "orig_code": 4040,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 4566,
+    "codebook_l2": 0.6714774370193481,
+    "mse": 4.232057472108863e-05,
+    "lpips": 0.0008232205873355269,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2245,
+    "codebook_l2": 1.3268146514892578,
+    "mse": 0.0003332903143018484,
+    "lpips": 0.0032465578988194466,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5173,
+    "codebook_l2": 7.3370256423950195,
+    "mse": 0.004570845048874617,
+    "lpips": 0.03306251019239426,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_18320.npz",
+   "frame": 2,
+   "cell": 15,
+   "orig_code": 7978,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 241,
+    "codebook_l2": 0.152528315782547,
+    "mse": 1.9649144178401912e-07,
+    "lpips": 5.036694801674457e-06,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5205,
+    "codebook_l2": 0.21890906989574432,
+    "mse": 8.88402325927018e-07,
+    "lpips": 1.5794965293025598e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1157,
+    "codebook_l2": 2.7966532707214355,
+    "mse": 3.705170820467174e-05,
+    "lpips": 0.0007886727107688785,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_40763.npz",
+   "frame": 11,
+   "cell": 13,
+   "orig_code": 3027,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6327,
+    "codebook_l2": 0.45536407828330994,
+    "mse": 5.901227268623188e-06,
+    "lpips": 0.00017438216309528798,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6851,
+    "codebook_l2": 0.5487864017486572,
+    "mse": 1.9049526599701494e-05,
+    "lpips": 0.00035688650677911937,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2919,
+    "codebook_l2": 0.7985708117485046,
+    "mse": 5.398064240580425e-05,
+    "lpips": 0.000840843073092401,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_16150.npz",
+   "frame": 13,
+   "cell": 2,
+   "orig_code": 844,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 4082,
+    "codebook_l2": 0.5966932773590088,
+    "mse": 1.9333607269800268e-05,
+    "lpips": 0.00034963834332302213,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3578,
+    "codebook_l2": 1.0948454141616821,
+    "mse": 0.00031305744778364897,
+    "lpips": 0.00449188519269228,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 785,
+    "codebook_l2": 3.8937575817108154,
+    "mse": 0.0014553832588717341,
+    "lpips": 0.019290806725621223,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_06373.npz",
+   "frame": 13,
+   "cell": 9,
+   "orig_code": 3451,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 2105,
+    "codebook_l2": 0.268169105052948,
+    "mse": 1.1783481568272691e-05,
+    "lpips": 0.0002165297482861206,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 863,
+    "codebook_l2": 0.3391442894935608,
+    "mse": 1.2320410860411357e-05,
+    "lpips": 0.00035047606797888875,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4327,
+    "codebook_l2": 2.5666768550872803,
+    "mse": 0.00014503404963761568,
+    "lpips": 0.0024866836611181498,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_27065.npz",
+   "frame": 4,
+   "cell": 5,
+   "orig_code": 6165,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6058,
+    "codebook_l2": 0.3092173635959625,
+    "mse": 1.0202903467870783e-05,
+    "lpips": 0.00025064899818971753,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2150,
+    "codebook_l2": 0.3821842074394226,
+    "mse": 2.953389412141405e-05,
+    "lpips": 0.0006052544340491295,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 8083,
+    "codebook_l2": 2.892822027206421,
+    "mse": 0.00040868110954761505,
+    "lpips": 0.006726465187966824,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_05046.npz",
+   "frame": 1,
+   "cell": 7,
+   "orig_code": 3451,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 2105,
+    "codebook_l2": 0.268169105052948,
+    "mse": 2.8678059607045725e-06,
+    "lpips": 0.00019942762446589768,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 863,
+    "codebook_l2": 0.3391442894935608,
+    "mse": 4.561240984912729e-06,
+    "lpips": 0.00012766927829943597,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1855,
+    "codebook_l2": 2.546377658843994,
+    "mse": 6.67777712806128e-05,
+    "lpips": 0.0026127283927053213,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_13603.npz",
+   "frame": 8,
+   "cell": 9,
+   "orig_code": 5289,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1928,
+    "codebook_l2": 0.40177565813064575,
+    "mse": 8.407845598412678e-06,
+    "lpips": 0.00025995849864557385,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3156,
+    "codebook_l2": 0.4939485490322113,
+    "mse": 7.043044661259046e-06,
+    "lpips": 0.00012155986041761935,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2202,
+    "codebook_l2": 13.53154182434082,
+    "mse": 0.002213758183643222,
+    "lpips": 0.048380106687545776,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_10739.npz",
+   "frame": 1,
+   "cell": 14,
+   "orig_code": 5954,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 7300,
+    "codebook_l2": 0.3940450847148895,
+    "mse": 1.9485005395836197e-06,
+    "lpips": 7.96562380855903e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3991,
+    "codebook_l2": 0.43672218918800354,
+    "mse": 1.0304493116564117e-06,
+    "lpips": 4.426384111866355e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6369,
+    "codebook_l2": 3.282106399536133,
+    "mse": 8.865334530128166e-05,
+    "lpips": 0.0037347604520618916,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_17612.npz",
+   "frame": 1,
+   "cell": 14,
+   "orig_code": 7300,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 490,
+    "codebook_l2": 0.26616477966308594,
+    "mse": 3.646462971573783e-07,
+    "lpips": 1.560062082717195e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3068,
+    "codebook_l2": 0.34208694100379944,
+    "mse": 1.224032644131512e-06,
+    "lpips": 7.407953671645373e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1544,
+    "codebook_l2": 3.1021435260772705,
+    "mse": 3.800092963501811e-05,
+    "lpips": 0.0012907052878290415,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_34134.npz",
+   "frame": 1,
+   "cell": 1,
+   "orig_code": 3077,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 3335,
+    "codebook_l2": 0.36945825815200806,
+    "mse": 6.558309451065725e-06,
+    "lpips": 0.00014620722504332662,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7634,
+    "codebook_l2": 0.4796443283557892,
+    "mse": 8.348246410605498e-06,
+    "lpips": 0.00025283292052336037,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1393,
+    "codebook_l2": 3.6316182613372803,
+    "mse": 0.001522033242508769,
+    "lpips": 0.016302810981869698,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_24470.npz",
+   "frame": 3,
+   "cell": 2,
+   "orig_code": 1024,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 1197,
+    "codebook_l2": 0.4755929410457611,
+    "mse": 4.46034164269804e-06,
+    "lpips": 0.00011283429921604693,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2903,
+    "codebook_l2": 0.9717803001403809,
+    "mse": 1.8584865756565705e-05,
+    "lpips": 0.00036486395401880145,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1766,
+    "codebook_l2": 4.447879314422607,
+    "mse": 0.0007647788152098656,
+    "lpips": 0.013052104972302914,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_24275.npz",
+   "frame": 13,
+   "cell": 11,
+   "orig_code": 3712,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 4684,
+    "codebook_l2": 0.35893288254737854,
+    "mse": 2.102912731061224e-06,
+    "lpips": 8.967492613010108e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5088,
+    "codebook_l2": 0.5052047967910767,
+    "mse": 1.8333288380745216e-06,
+    "lpips": 5.489061732077971e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4728,
+    "codebook_l2": 3.464869499206543,
+    "mse": 9.001040598377585e-05,
+    "lpips": 0.009489728137850761,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_39387.npz",
+   "frame": 10,
+   "cell": 3,
+   "orig_code": 5399,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 7555,
+    "codebook_l2": 0.6357316970825195,
+    "mse": 1.9840523236780427e-05,
+    "lpips": 0.000642101455014199,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7502,
+    "codebook_l2": 0.812652587890625,
+    "mse": 5.280029654386453e-05,
+    "lpips": 0.000881371961440891,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4126,
+    "codebook_l2": 2.880129098892212,
+    "mse": 0.00016562128439545631,
+    "lpips": 0.007095757871866226,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_02268.npz",
+   "frame": 9,
+   "cell": 5,
+   "orig_code": 6215,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6255,
+    "codebook_l2": 0.7138398289680481,
+    "mse": 6.456204573623836e-06,
+    "lpips": 0.00029674737015739083,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 8169,
+    "codebook_l2": 1.3945941925048828,
+    "mse": 2.4901037249946967e-05,
+    "lpips": 0.0017736107110977173,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4390,
+    "codebook_l2": 8.539682388305664,
+    "mse": 0.0020859907381236553,
+    "lpips": 0.07658718526363373,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_17008.npz",
+   "frame": 14,
+   "cell": 9,
+   "orig_code": 4583,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 6649,
+    "codebook_l2": 0.8605167269706726,
+    "mse": 7.93770159361884e-05,
+    "lpips": 0.00107983173802495,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 264,
+    "codebook_l2": 1.0480390787124634,
+    "mse": 7.002898928476498e-05,
+    "lpips": 0.0014985041925683618,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 224,
+    "codebook_l2": 2.781191349029541,
+    "mse": 0.0006082480540499091,
+    "lpips": 0.011287474073469639,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_32766.npz",
+   "frame": 7,
+   "cell": 2,
+   "orig_code": 1186,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5121,
+    "codebook_l2": 0.744460940361023,
+    "mse": 6.32620958640473e-06,
+    "lpips": 8.975276432465762e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1288,
+    "codebook_l2": 1.637925624847412,
+    "mse": 0.000409773550927639,
+    "lpips": 0.003145635826513171,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5504,
+    "codebook_l2": 6.274423122406006,
+    "mse": 0.003786602756008506,
+    "lpips": 0.03840386122465134,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_01224.npz",
+   "frame": 0,
+   "cell": 15,
+   "orig_code": 1928,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 5740,
+    "codebook_l2": 0.300868421792984,
+    "mse": 9.518781780570862e-07,
+    "lpips": 3.684184775920585e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6229,
+    "codebook_l2": 0.3694685697555542,
+    "mse": 6.45837644697167e-07,
+    "lpips": 3.716120409080759e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2568,
+    "codebook_l2": 9.897314071655273,
+    "mse": 0.001157497870735824,
+    "lpips": 0.028383459895849228,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_39445.npz",
+   "frame": 2,
+   "cell": 10,
+   "orig_code": 2617,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 2818,
+    "codebook_l2": 1.1106740236282349,
+    "mse": 0.00013545920955948532,
+    "lpips": 0.0024339291267096996,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5123,
+    "codebook_l2": 1.465890884399414,
+    "mse": 0.00011117257236037403,
+    "lpips": 0.0018870045896619558,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6229,
+    "codebook_l2": 8.822335243225098,
+    "mse": 0.005730371922254562,
+    "lpips": 0.046645089983940125,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_17806.npz",
+   "frame": 3,
+   "cell": 3,
+   "orig_code": 4769,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 2960,
+    "codebook_l2": 0.30029258131980896,
+    "mse": 3.4103031794074923e-06,
+    "lpips": 8.77271086210385e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7744,
+    "codebook_l2": 0.3561629354953766,
+    "mse": 5.580529432336334e-06,
+    "lpips": 0.00014071384794078767,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6826,
+    "codebook_l2": 4.133411407470703,
+    "mse": 0.00021188100799918175,
+    "lpips": 0.002636279445141554,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_10869.npz",
+   "frame": 10,
+   "cell": 5,
+   "orig_code": 3764,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 4554,
+    "codebook_l2": 0.31519681215286255,
+    "mse": 4.474630713957595e-06,
+    "lpips": 8.394967881031334e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6266,
+    "codebook_l2": 0.37511569261550903,
+    "mse": 9.719998161017429e-06,
+    "lpips": 0.00018616626039147377,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 899,
+    "codebook_l2": 2.694263458251953,
+    "mse": 0.00030433369101956487,
+    "lpips": 0.005018419586122036,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_14967.npz",
+   "frame": 5,
+   "cell": 10,
+   "orig_code": 3299,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 4869,
+    "codebook_l2": 0.6149025559425354,
+    "mse": 2.6210458599962294e-05,
+    "lpips": 0.0012427077163010836,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4461,
+    "codebook_l2": 0.7262135744094849,
+    "mse": 2.7132860850542784e-05,
+    "lpips": 0.0013592850882560015,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2414,
+    "codebook_l2": 1.9587774276733398,
+    "mse": 9.559824684401974e-05,
+    "lpips": 0.0027116909623146057,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_19450.npz",
+   "frame": 4,
+   "cell": 5,
+   "orig_code": 2906,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7358,
+    "codebook_l2": 0.711012601852417,
+    "mse": 8.781418728176504e-06,
+    "lpips": 0.0002364229003433138,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 884,
+    "codebook_l2": 1.3553589582443237,
+    "mse": 0.0001319597358815372,
+    "lpips": 0.0017384839011356235,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5119,
+    "codebook_l2": 8.60452938079834,
+    "mse": 0.007676231674849987,
+    "lpips": 0.05593573674559593,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_29872.npz",
+   "frame": 1,
+   "cell": 9,
+   "orig_code": 3334,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7751,
+    "codebook_l2": 1.0407936573028564,
+    "mse": 0.00013277048128657043,
+    "lpips": 0.0031347917392849922,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4328,
+    "codebook_l2": 1.2442800998687744,
+    "mse": 0.00020487303845584393,
+    "lpips": 0.0034708951134234667,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1432,
+    "codebook_l2": 2.6299703121185303,
+    "mse": 0.0014743285719305277,
+    "lpips": 0.020625373348593712,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_15591.npz",
+   "frame": 10,
+   "cell": 15,
+   "orig_code": 1513,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1336,
+    "codebook_l2": 0.5483270287513733,
+    "mse": 2.1773366825073026e-05,
+    "lpips": 0.0006012602243572474,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4869,
+    "codebook_l2": 0.6332768797874451,
+    "mse": 8.735751907806844e-05,
+    "lpips": 0.0013337366981431842,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3391,
+    "codebook_l2": 2.109184741973877,
+    "mse": 0.00042697027674876153,
+    "lpips": 0.010419584810733795,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_22563.npz",
+   "frame": 0,
+   "cell": 5,
+   "orig_code": 1398,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 7899,
+    "codebook_l2": 0.15349748730659485,
+    "mse": 1.099842165785958e-06,
+    "lpips": 1.2821548807551153e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2400,
+    "codebook_l2": 0.23070243000984192,
+    "mse": 3.297129296697676e-06,
+    "lpips": 3.997028761659749e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2868,
+    "codebook_l2": 2.476612091064453,
+    "mse": 0.00019631900067906827,
+    "lpips": 0.003944873809814453,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_15721.npz",
+   "frame": 6,
+   "cell": 3,
+   "orig_code": 7621,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 3540,
+    "codebook_l2": 0.8540585041046143,
+    "mse": 0.00010157903307117522,
+    "lpips": 0.001376503612846136,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6395,
+    "codebook_l2": 2.058286190032959,
+    "mse": 0.00031295581720769405,
+    "lpips": 0.003617288079112768,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5031,
+    "codebook_l2": 9.113774299621582,
+    "mse": 0.005586632527410984,
+    "lpips": 0.06787460297346115,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_41962.npz",
+   "frame": 11,
+   "cell": 4,
+   "orig_code": 5033,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 1118,
+    "codebook_l2": 0.3008509874343872,
+    "mse": 9.500867236056365e-06,
+    "lpips": 0.00014550307241734117,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4372,
+    "codebook_l2": 0.3538823127746582,
+    "mse": 1.6180394595721737e-05,
+    "lpips": 0.0002387231943430379,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6092,
+    "codebook_l2": 8.71634292602539,
+    "mse": 0.0015076998388394713,
+    "lpips": 0.0234120711684227,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_40321.npz",
+   "frame": 7,
+   "cell": 8,
+   "orig_code": 5740,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 3064,
+    "codebook_l2": 0.2816125750541687,
+    "mse": 4.4129337766207755e-06,
+    "lpips": 0.00021851048222742975,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1791,
+    "codebook_l2": 0.33577990531921387,
+    "mse": 7.014690254436573e-06,
+    "lpips": 0.00026881173835135996,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5685,
+    "codebook_l2": 3.105077028274536,
+    "mse": 0.0008256306755356491,
+    "lpips": 0.007042182143777609,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_24185.npz",
+   "frame": 10,
+   "cell": 8,
+   "orig_code": 4730,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 8056,
+    "codebook_l2": 1.0487780570983887,
+    "mse": 8.204080222640187e-05,
+    "lpips": 0.0018935390980914235,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5547,
+    "codebook_l2": 1.2830530405044556,
+    "mse": 0.00026115638320334256,
+    "lpips": 0.004210947081446648,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2600,
+    "codebook_l2": 2.8392961025238037,
+    "mse": 0.0008662375621497631,
+    "lpips": 0.017973175272345543,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_26811.npz",
+   "frame": 11,
+   "cell": 0,
+   "orig_code": 7699,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1802,
+    "codebook_l2": 0.23894870281219482,
+    "mse": 1.0474210512256832e-06,
+    "lpips": 1.947364398802165e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4562,
+    "codebook_l2": 0.29520466923713684,
+    "mse": 8.94315689947689e-07,
+    "lpips": 1.7120251868618652e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4796,
+    "codebook_l2": 2.8991384506225586,
+    "mse": 3.156101593049243e-05,
+    "lpips": 0.0005469791358336806,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_15858.npz",
+   "frame": 3,
+   "cell": 10,
+   "orig_code": 6344,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 2064,
+    "codebook_l2": 0.5058410167694092,
+    "mse": 0.00011671146785374731,
+    "lpips": 0.0015163931529968977,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5006,
+    "codebook_l2": 0.6031303405761719,
+    "mse": 7.253433432197198e-05,
+    "lpips": 0.0012539055896922946,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6569,
+    "codebook_l2": 1.974360466003418,
+    "mse": 0.00023002880334388465,
+    "lpips": 0.0026371129788458347,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_19610.npz",
+   "frame": 1,
+   "cell": 2,
+   "orig_code": 6215,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6255,
+    "codebook_l2": 0.7138398289680481,
+    "mse": 0.00011998606350971386,
+    "lpips": 0.0016739701386541128,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 8169,
+    "codebook_l2": 1.3945941925048828,
+    "mse": 0.00017583584121894091,
+    "lpips": 0.0019551506265997887,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6003,
+    "codebook_l2": 10.637735366821289,
+    "mse": 0.004182905424386263,
+    "lpips": 0.037711888551712036,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_25453.npz",
+   "frame": 0,
+   "cell": 10,
+   "orig_code": 4119,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6422,
+    "codebook_l2": 0.2700473368167877,
+    "mse": 2.571906406956259e-06,
+    "lpips": 5.861738827661611e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3991,
+    "codebook_l2": 0.33928626775741577,
+    "mse": 2.5944955268641934e-06,
+    "lpips": 4.671121132560074e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6454,
+    "codebook_l2": 3.048381805419922,
+    "mse": 0.00016787435743026435,
+    "lpips": 0.0029767691157758236,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_42855.npz",
+   "frame": 8,
+   "cell": 14,
+   "orig_code": 2400,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 7899,
+    "codebook_l2": 0.1671776920557022,
+    "mse": 7.635816245965543e-07,
+    "lpips": 2.9220858777989633e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1398,
+    "codebook_l2": 0.23070243000984192,
+    "mse": 1.913024789246265e-06,
+    "lpips": 6.764171848772094e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4260,
+    "codebook_l2": 2.6958091259002686,
+    "mse": 4.732570596388541e-05,
+    "lpips": 0.0016555737238377333,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_42606.npz",
+   "frame": 3,
+   "cell": 3,
+   "orig_code": 4878,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 6148,
+    "codebook_l2": 0.4841179847717285,
+    "mse": 3.945952812500764e-06,
+    "lpips": 7.300834113266319e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5260,
+    "codebook_l2": 0.570799708366394,
+    "mse": 7.324202215386322e-06,
+    "lpips": 0.00011071719927713275,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4762,
+    "codebook_l2": 2.5485167503356934,
+    "mse": 0.00010787087376229465,
+    "lpips": 0.001810298883356154,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_40989.npz",
+   "frame": 2,
+   "cell": 12,
+   "orig_code": 4684,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5945,
+    "codebook_l2": 0.31453198194503784,
+    "mse": 2.660604422999313e-06,
+    "lpips": 2.969589695567265e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3464,
+    "codebook_l2": 0.3950047492980957,
+    "mse": 2.2473591343441512e-06,
+    "lpips": 3.838165503111668e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3791,
+    "codebook_l2": 3.385066032409668,
+    "mse": 0.00017357122851535678,
+    "lpips": 0.002774901920929551,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_00303.npz",
+   "frame": 11,
+   "cell": 0,
+   "orig_code": 7821,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 5212,
+    "codebook_l2": 1.168612003326416,
+    "mse": 0.0007149091688916087,
+    "lpips": 0.0054461536929011345,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2672,
+    "codebook_l2": 2.1075439453125,
+    "mse": 0.0017616332042962313,
+    "lpips": 0.014412390999495983,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5017,
+    "codebook_l2": 12.30970287322998,
+    "mse": 0.01161171030253172,
+    "lpips": 0.09266066551208496,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_17306.npz",
+   "frame": 12,
+   "cell": 8,
+   "orig_code": 4417,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 4943,
+    "codebook_l2": 0.7289841175079346,
+    "mse": 6.27910194452852e-05,
+    "lpips": 0.003224729560315609,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 392,
+    "codebook_l2": 0.828339159488678,
+    "mse": 5.798147321911529e-05,
+    "lpips": 0.0022553058806806803,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2349,
+    "codebook_l2": 3.5417885780334473,
+    "mse": 0.00043006124906241894,
+    "lpips": 0.02293737232685089,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_27315.npz",
+   "frame": 14,
+   "cell": 10,
+   "orig_code": 7391,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1892,
+    "codebook_l2": 0.5666074156761169,
+    "mse": 1.5380390323116444e-05,
+    "lpips": 0.00038654799573123455,
+    "other_frames_max_abs_diff": 3.5762786865234375e-07
+   },
+   "b_nn10": {
+    "code": 4110,
+    "codebook_l2": 0.6780319213867188,
+    "mse": 2.6744548449642025e-05,
+    "lpips": 0.0007157954387366772,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3765,
+    "codebook_l2": 4.145027160644531,
+    "mse": 0.00046854684478603303,
+    "lpips": 0.006344501860439777,
+    "other_frames_max_abs_diff": 3.5762786865234375e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_34360.npz",
+   "frame": 7,
+   "cell": 3,
+   "orig_code": 4248,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 70,
+    "codebook_l2": 0.7911192774772644,
+    "mse": 0.0001533016184112057,
+    "lpips": 0.0015356556978076696,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4516,
+    "codebook_l2": 1.95249605178833,
+    "mse": 0.0004752968088723719,
+    "lpips": 0.004462365061044693,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1877,
+    "codebook_l2": 9.458307266235352,
+    "mse": 0.006565844174474478,
+    "lpips": 0.06770952045917511,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_20076.npz",
+   "frame": 7,
+   "cell": 12,
+   "orig_code": 4684,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5945,
+    "codebook_l2": 0.31453198194503784,
+    "mse": 4.9374903028365225e-06,
+    "lpips": 0.0001012489155982621,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3464,
+    "codebook_l2": 0.3950047492980957,
+    "mse": 9.705046977614984e-06,
+    "lpips": 9.34269919525832e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4131,
+    "codebook_l2": 1.759548306465149,
+    "mse": 8.25738170533441e-05,
+    "lpips": 0.001542512560263276,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_03104.npz",
+   "frame": 14,
+   "cell": 8,
+   "orig_code": 591,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7867,
+    "codebook_l2": 0.22989077866077423,
+    "mse": 1.924947355291806e-06,
+    "lpips": 4.932125739287585e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3854,
+    "codebook_l2": 0.30738458037376404,
+    "mse": 2.266868023070856e-06,
+    "lpips": 9.031395893543959e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5695,
+    "codebook_l2": 2.4567060470581055,
+    "mse": 4.694923336501233e-05,
+    "lpips": 0.0010237647220492363,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_35003.npz",
+   "frame": 7,
+   "cell": 6,
+   "orig_code": 3068,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7300,
+    "codebook_l2": 0.34208694100379944,
+    "mse": 8.16452575236326e-06,
+    "lpips": 0.000191038241609931,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3894,
+    "codebook_l2": 0.44647812843322754,
+    "mse": 2.1576197468675673e-06,
+    "lpips": 4.335176708991639e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6434,
+    "codebook_l2": 3.081864595413208,
+    "mse": 0.00013094261521473527,
+    "lpips": 0.002733002183958888,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_12600.npz",
+   "frame": 2,
+   "cell": 0,
+   "orig_code": 7249,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 3278,
+    "codebook_l2": 0.451585978269577,
+    "mse": 3.0187466109055094e-06,
+    "lpips": 8.092586358543485e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3727,
+    "codebook_l2": 0.5954060554504395,
+    "mse": 5.333079752745107e-05,
+    "lpips": 0.0009438904235139489,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5699,
+    "codebook_l2": 1.640204668045044,
+    "mse": 0.0006142476922832429,
+    "lpips": 0.010318450629711151,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_10567.npz",
+   "frame": 3,
+   "cell": 2,
+   "orig_code": 5795,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1848,
+    "codebook_l2": 1.0308457612991333,
+    "mse": 0.0001368026714771986,
+    "lpips": 0.001957952044904232,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4042,
+    "codebook_l2": 1.3280057907104492,
+    "mse": 0.00021278677741065621,
+    "lpips": 0.001686112955212593,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1428,
+    "codebook_l2": 6.5888142585754395,
+    "mse": 0.0025344095192849636,
+    "lpips": 0.04004857316613197,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_17080.npz",
+   "frame": 14,
+   "cell": 11,
+   "orig_code": 4032,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5205,
+    "codebook_l2": 0.23701314628124237,
+    "mse": 7.757909088468296e-07,
+    "lpips": 2.435868009342812e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6422,
+    "codebook_l2": 0.3039886951446533,
+    "mse": 1.6037702152971178e-06,
+    "lpips": 4.348299989942461e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1601,
+    "codebook_l2": 3.7811789512634277,
+    "mse": 4.605756839737296e-05,
+    "lpips": 0.0026662503369152546,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_23220.npz",
+   "frame": 0,
+   "cell": 6,
+   "orig_code": 5091,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 3220,
+    "codebook_l2": 0.7238456010818481,
+    "mse": 2.294121077284217e-05,
+    "lpips": 0.00022478857135865837,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 256,
+    "codebook_l2": 0.9808412194252014,
+    "mse": 0.00016744928143452853,
+    "lpips": 0.0020466262940317392,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3062,
+    "codebook_l2": 4.7194952964782715,
+    "mse": 0.0030280319042503834,
+    "lpips": 0.023706426844000816,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_26558.npz",
+   "frame": 12,
+   "cell": 11,
+   "orig_code": 2108,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 490,
+    "codebook_l2": 0.26711973547935486,
+    "mse": 1.5562978660454974e-05,
+    "lpips": 0.00036227997043170035,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3718,
+    "codebook_l2": 0.3442171514034271,
+    "mse": 1.810887988540344e-05,
+    "lpips": 0.00045679521281272173,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 7961,
+    "codebook_l2": 3.0968446731567383,
+    "mse": 0.0001847627281676978,
+    "lpips": 0.0029092610348016024,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_40847.npz",
+   "frame": 9,
+   "cell": 15,
+   "orig_code": 7699,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1802,
+    "codebook_l2": 0.23894870281219482,
+    "mse": 7.811185014361399e-07,
+    "lpips": 1.3138239410181995e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4562,
+    "codebook_l2": 0.29520466923713684,
+    "mse": 1.5823450212337775e-06,
+    "lpips": 2.2988870114204474e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 228,
+    "codebook_l2": 8.730653762817383,
+    "mse": 0.0016287298640236259,
+    "lpips": 0.020344646647572517,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_42478.npz",
+   "frame": 7,
+   "cell": 10,
+   "orig_code": 4304,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 7101,
+    "codebook_l2": 0.5127390027046204,
+    "mse": 1.2922571841045283e-05,
+    "lpips": 0.0003641292278189212,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3484,
+    "codebook_l2": 0.6199126243591309,
+    "mse": 1.503122166468529e-05,
+    "lpips": 0.0004931523581035435,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5498,
+    "codebook_l2": 3.276606798171997,
+    "mse": 0.0003552052075974643,
+    "lpips": 0.008556111715734005,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_24930.npz",
+   "frame": 12,
+   "cell": 11,
+   "orig_code": 3144,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1101,
+    "codebook_l2": 0.8572505712509155,
+    "mse": 0.00010194249625783414,
+    "lpips": 0.0007916393224149942,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7067,
+    "codebook_l2": 1.7353644371032715,
+    "mse": 0.00036398376687429845,
+    "lpips": 0.003993491642177105,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2409,
+    "codebook_l2": 9.03178596496582,
+    "mse": 0.005585660692304373,
+    "lpips": 0.04720456898212433,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_09504.npz",
+   "frame": 12,
+   "cell": 9,
+   "orig_code": 2016,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 4712,
+    "codebook_l2": 0.39480310678482056,
+    "mse": 4.751253527501831e-06,
+    "lpips": 0.00010983335960190743,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3348,
+    "codebook_l2": 0.5093201994895935,
+    "mse": 1.4534895854012575e-05,
+    "lpips": 0.00028354712412692606,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4351,
+    "codebook_l2": 2.4766149520874023,
+    "mse": 0.0001602859701961279,
+    "lpips": 0.004303064662963152,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_10363.npz",
+   "frame": 6,
+   "cell": 4,
+   "orig_code": 4323,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5630,
+    "codebook_l2": 0.5127520561218262,
+    "mse": 1.3272991054691374e-05,
+    "lpips": 0.00025515275774523616,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5380,
+    "codebook_l2": 0.6583805680274963,
+    "mse": 3.328404272906482e-05,
+    "lpips": 0.00045721844071522355,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 712,
+    "codebook_l2": 1.6434670686721802,
+    "mse": 0.000164964803843759,
+    "lpips": 0.0026792637072503567,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_28524.npz",
+   "frame": 9,
+   "cell": 1,
+   "orig_code": 1413,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 7264,
+    "codebook_l2": 0.7065805792808533,
+    "mse": 0.00012218259507790208,
+    "lpips": 0.0011036195792257786,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 228,
+    "codebook_l2": 1.4018948078155518,
+    "mse": 0.000397908384911716,
+    "lpips": 0.002641954692080617,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6890,
+    "codebook_l2": 6.9733171463012695,
+    "mse": 0.0035419638734310865,
+    "lpips": 0.02999783679842949,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_16017.npz",
+   "frame": 11,
+   "cell": 9,
+   "orig_code": 4494,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 6327,
+    "codebook_l2": 0.45342060923576355,
+    "mse": 2.4465507522108965e-05,
+    "lpips": 0.0005554333329200745,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2601,
+    "codebook_l2": 0.6095353960990906,
+    "mse": 4.311914017307572e-05,
+    "lpips": 0.0006336536025628448,
+    "other_frames_max_abs_diff": 1.7881393432617188e-07
+   },
+   "c_random": {
+    "code": 7149,
+    "codebook_l2": 3.6309986114501953,
+    "mse": 0.0006642075022682548,
+    "lpips": 0.007347315549850464,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_29095.npz",
+   "frame": 9,
+   "cell": 3,
+   "orig_code": 5824,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 8158,
+    "codebook_l2": 0.581287682056427,
+    "mse": 4.0935096876637544e-06,
+    "lpips": 4.967885615769774e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5697,
+    "codebook_l2": 0.6638488173484802,
+    "mse": 4.854005965171382e-06,
+    "lpips": 4.7206376621033996e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3985,
+    "codebook_l2": 1.3850284814834595,
+    "mse": 2.5616958737373352e-05,
+    "lpips": 0.0003743857378140092,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_38035.npz",
+   "frame": 7,
+   "cell": 1,
+   "orig_code": 7902,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 4562,
+    "codebook_l2": 0.30515819787979126,
+    "mse": 1.73484420429304e-06,
+    "lpips": 4.7426459786947817e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3273,
+    "codebook_l2": 0.40251675248146057,
+    "mse": 1.6839430827531032e-06,
+    "lpips": 5.694933497579768e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6388,
+    "codebook_l2": 4.3167829513549805,
+    "mse": 0.00021896451653447002,
+    "lpips": 0.006688924506306648,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_41270.npz",
+   "frame": 13,
+   "cell": 9,
+   "orig_code": 5089,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 8028,
+    "codebook_l2": 0.4066922664642334,
+    "mse": 3.4447275538695976e-06,
+    "lpips": 0.00011962922872044146,
+    "other_frames_max_abs_diff": 3.5762786865234375e-07
+   },
+   "b_nn10": {
+    "code": 3271,
+    "codebook_l2": 0.5193522572517395,
+    "mse": 1.0227240636595525e-05,
+    "lpips": 0.0003790169139392674,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3898,
+    "codebook_l2": 3.6791648864746094,
+    "mse": 0.0003465635236352682,
+    "lpips": 0.014966252259910107,
+    "other_frames_max_abs_diff": 3.5762786865234375e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_36112.npz",
+   "frame": 13,
+   "cell": 9,
+   "orig_code": 4397,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 966,
+    "codebook_l2": 0.8697099089622498,
+    "mse": 2.018820305238478e-05,
+    "lpips": 0.00040382673614658415,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5160,
+    "codebook_l2": 1.1052643060684204,
+    "mse": 4.8953512305160984e-05,
+    "lpips": 0.0008253816049546003,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5955,
+    "codebook_l2": 2.7705087661743164,
+    "mse": 0.00034147780388593674,
+    "lpips": 0.004251529462635517,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_33996.npz",
+   "frame": 0,
+   "cell": 6,
+   "orig_code": 4082,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 4945,
+    "codebook_l2": 0.5471984148025513,
+    "mse": 1.0656148333509918e-05,
+    "lpips": 0.00015527900541201234,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5043,
+    "codebook_l2": 0.8702892661094666,
+    "mse": 1.9585684640333056e-05,
+    "lpips": 0.000380664219846949,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2115,
+    "codebook_l2": 3.398149251937866,
+    "mse": 0.0005947432364337146,
+    "lpips": 0.008549291640520096,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_36879.npz",
+   "frame": 8,
+   "cell": 10,
+   "orig_code": 2404,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 6572,
+    "codebook_l2": 0.504692018032074,
+    "mse": 1.5130504834814928e-05,
+    "lpips": 0.0002870755270123482,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1513,
+    "codebook_l2": 0.6532608270645142,
+    "mse": 1.3805110938847065e-05,
+    "lpips": 0.00032404152443632483,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2607,
+    "codebook_l2": 2.075481414794922,
+    "mse": 0.00010207332525169477,
+    "lpips": 0.0035741571336984634,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_13038.npz",
+   "frame": 12,
+   "cell": 15,
+   "orig_code": 3685,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 163,
+    "codebook_l2": 0.5127325057983398,
+    "mse": 3.869873035000637e-05,
+    "lpips": 0.000898126745596528,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7585,
+    "codebook_l2": 0.6248775124549866,
+    "mse": 1.5287841961253434e-05,
+    "lpips": 0.0004899619380012155,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1279,
+    "codebook_l2": 2.59863018989563,
+    "mse": 0.00015304482076317072,
+    "lpips": 0.0056604668498039246,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_14024.npz",
+   "frame": 1,
+   "cell": 12,
+   "orig_code": 6364,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5570,
+    "codebook_l2": 0.17828084528446198,
+    "mse": 4.228780596804427e-07,
+    "lpips": 1.023795994115062e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 830,
+    "codebook_l2": 0.23067761957645416,
+    "mse": 4.3001199401260237e-07,
+    "lpips": 1.476212219131412e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3720,
+    "codebook_l2": 2.908024787902832,
+    "mse": 6.048816067050211e-05,
+    "lpips": 0.001042001647874713,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_00363.npz",
+   "frame": 5,
+   "cell": 14,
+   "orig_code": 3484,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 3493,
+    "codebook_l2": 0.5254441499710083,
+    "mse": 3.2278101571137086e-05,
+    "lpips": 0.0007576641510240734,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4304,
+    "codebook_l2": 0.6199126243591309,
+    "mse": 4.842204725719057e-05,
+    "lpips": 0.001452913973480463,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5829,
+    "codebook_l2": 6.272902011871338,
+    "mse": 0.00041226274333894253,
+    "lpips": 0.013009664602577686,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_42396.npz",
+   "frame": 7,
+   "cell": 1,
+   "orig_code": 6985,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1447,
+    "codebook_l2": 0.6292579770088196,
+    "mse": 5.778684135293588e-05,
+    "lpips": 0.0011416136985644698,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3912,
+    "codebook_l2": 0.9657437801361084,
+    "mse": 0.00010698904225137085,
+    "lpips": 0.0020284662023186684,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6402,
+    "codebook_l2": 4.138397693634033,
+    "mse": 0.001366226002573967,
+    "lpips": 0.020023467019200325,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_41146.npz",
+   "frame": 4,
+   "cell": 2,
+   "orig_code": 3466,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 6730,
+    "codebook_l2": 0.7435944676399231,
+    "mse": 0.00010141250095330179,
+    "lpips": 0.000990501488558948,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5146,
+    "codebook_l2": 1.7248471975326538,
+    "mse": 0.00020896884961985052,
+    "lpips": 0.0023124022409319878,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6914,
+    "codebook_l2": 8.812161445617676,
+    "mse": 0.007027396000921726,
+    "lpips": 0.08041650056838989,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_42580.npz",
+   "frame": 10,
+   "cell": 5,
+   "orig_code": 3607,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 2556,
+    "codebook_l2": 0.5524066686630249,
+    "mse": 7.446869858540595e-05,
+    "lpips": 0.001326495548710227,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5258,
+    "codebook_l2": 0.7149254679679871,
+    "mse": 9.612538269720972e-05,
+    "lpips": 0.0010520946234464645,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1563,
+    "codebook_l2": 1.5750536918640137,
+    "mse": 0.00019076955504715443,
+    "lpips": 0.002539741573855281,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_32328.npz",
+   "frame": 14,
+   "cell": 9,
+   "orig_code": 6627,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 3405,
+    "codebook_l2": 0.4507372975349426,
+    "mse": 2.1006482711527497e-05,
+    "lpips": 0.0006164577789604664,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5089,
+    "codebook_l2": 0.5146586298942566,
+    "mse": 2.7911992219742388e-06,
+    "lpips": 0.00014706386718899012,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5552,
+    "codebook_l2": 3.415658473968506,
+    "mse": 0.0002624783373903483,
+    "lpips": 0.0077767325565218925,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_32783.npz",
+   "frame": 5,
+   "cell": 11,
+   "orig_code": 2670,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 6866,
+    "codebook_l2": 0.5180771946907043,
+    "mse": 3.4713644708972424e-05,
+    "lpips": 0.0005766843096353114,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6765,
+    "codebook_l2": 0.6347318291664124,
+    "mse": 6.725744606228545e-05,
+    "lpips": 0.0009720480884425342,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2213,
+    "codebook_l2": 5.4326958656311035,
+    "mse": 0.0007902408251538873,
+    "lpips": 0.016112443059682846,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_34878.npz",
+   "frame": 11,
+   "cell": 11,
+   "orig_code": 1098,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 1154,
+    "codebook_l2": 0.21416796743869781,
+    "mse": 5.18715864927799e-07,
+    "lpips": 1.2183574654045515e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5854,
+    "codebook_l2": 0.2551315128803253,
+    "mse": 5.043615374233923e-07,
+    "lpips": 1.843808604462538e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3021,
+    "codebook_l2": 10.185004234313965,
+    "mse": 0.0024035261012613773,
+    "lpips": 0.02242686226963997,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_12039.npz",
+   "frame": 1,
+   "cell": 14,
+   "orig_code": 1819,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1098,
+    "codebook_l2": 0.2794453799724579,
+    "mse": 9.277655408368446e-07,
+    "lpips": 6.811607454437762e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4032,
+    "codebook_l2": 0.3371220529079437,
+    "mse": 1.2781899840774713e-06,
+    "lpips": 8.845028060022742e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3035,
+    "codebook_l2": 3.453209161758423,
+    "mse": 3.218015990569256e-05,
+    "lpips": 0.0011433439794927835,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_16250.npz",
+   "frame": 7,
+   "cell": 2,
+   "orig_code": 5687,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1648,
+    "codebook_l2": 0.670840859413147,
+    "mse": 0.00010794560512294993,
+    "lpips": 0.0012907059863209724,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1413,
+    "codebook_l2": 1.4098397493362427,
+    "mse": 0.0004688068001996726,
+    "lpips": 0.00428474135696888,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4716,
+    "codebook_l2": 7.575090408325195,
+    "mse": 0.006770321633666754,
+    "lpips": 0.052633389830589294,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_37422.npz",
+   "frame": 0,
+   "cell": 2,
+   "orig_code": 786,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 3600,
+    "codebook_l2": 0.7223711609840393,
+    "mse": 1.948629505932331e-05,
+    "lpips": 0.0001916265900945291,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3369,
+    "codebook_l2": 1.7847117185592651,
+    "mse": 0.00014889873273205012,
+    "lpips": 0.0015439175767824054,
+    "other_frames_max_abs_diff": 1.7881393432617188e-07
+   },
+   "c_random": {
+    "code": 4818,
+    "codebook_l2": 13.144256591796875,
+    "mse": 0.004709124565124512,
+    "lpips": 0.05768296867609024,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_40817.npz",
+   "frame": 6,
+   "cell": 5,
+   "orig_code": 6460,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6765,
+    "codebook_l2": 0.5577950477600098,
+    "mse": 1.3971226508147083e-05,
+    "lpips": 0.0004445340600796044,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1241,
+    "codebook_l2": 0.6863018274307251,
+    "mse": 3.682231908896938e-05,
+    "lpips": 0.001460259547457099,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4615,
+    "codebook_l2": 3.2888588905334473,
+    "mse": 0.0001810034445952624,
+    "lpips": 0.004236079752445221,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_02545.npz",
+   "frame": 0,
+   "cell": 2,
+   "orig_code": 48,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1648,
+    "codebook_l2": 0.6888746619224548,
+    "mse": 0.00018429075134918094,
+    "lpips": 0.0019330339273437858,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 334,
+    "codebook_l2": 1.603345513343811,
+    "mse": 0.000692113651894033,
+    "lpips": 0.004363957792520523,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 531,
+    "codebook_l2": 8.0726318359375,
+    "mse": 0.010879740118980408,
+    "lpips": 0.04669378325343132,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_03181.npz",
+   "frame": 13,
+   "cell": 11,
+   "orig_code": 363,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5699,
+    "codebook_l2": 0.35131826996803284,
+    "mse": 1.7710151951177977e-05,
+    "lpips": 0.0004576395731419325,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3210,
+    "codebook_l2": 0.4293522238731384,
+    "mse": 3.564108919817954e-05,
+    "lpips": 0.001008146209642291,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 7672,
+    "codebook_l2": 2.8272311687469482,
+    "mse": 0.0001961734815267846,
+    "lpips": 0.0036992065142840147,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_38208.npz",
+   "frame": 14,
+   "cell": 6,
+   "orig_code": 7044,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5380,
+    "codebook_l2": 0.38491183519363403,
+    "mse": 3.7754143704660237e-06,
+    "lpips": 0.00013797302381135523,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3877,
+    "codebook_l2": 0.5781381726264954,
+    "mse": 7.469949196092784e-06,
+    "lpips": 0.00017861489322967827,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6981,
+    "codebook_l2": 3.601890802383423,
+    "mse": 0.00012581644114106894,
+    "lpips": 0.008120419457554817,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_22475.npz",
+   "frame": 1,
+   "cell": 14,
+   "orig_code": 8033,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 2400,
+    "codebook_l2": 0.2130742073059082,
+    "mse": 2.2002877813065425e-06,
+    "lpips": 6.060427404008806e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6691,
+    "codebook_l2": 0.2848249673843384,
+    "mse": 1.7018777498378768e-06,
+    "lpips": 4.0642062231199816e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3175,
+    "codebook_l2": 2.7319178581237793,
+    "mse": 6.1887338233646e-05,
+    "lpips": 0.0015079238219186664,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_00726.npz",
+   "frame": 12,
+   "cell": 4,
+   "orig_code": 5827,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 2177,
+    "codebook_l2": 0.7149354815483093,
+    "mse": 2.8360815122141503e-05,
+    "lpips": 0.0005858030635863543,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7888,
+    "codebook_l2": 0.7887920141220093,
+    "mse": 7.394925341941416e-05,
+    "lpips": 0.0010661970591172576,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4682,
+    "codebook_l2": 1.756208896636963,
+    "mse": 0.000133723093313165,
+    "lpips": 0.0020799865014851093,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_05610.npz",
+   "frame": 10,
+   "cell": 5,
+   "orig_code": 383,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 2772,
+    "codebook_l2": 0.7941513061523438,
+    "mse": 7.378261943813413e-05,
+    "lpips": 0.0011680165771394968,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 686,
+    "codebook_l2": 1.679785132408142,
+    "mse": 0.00025214452762156725,
+    "lpips": 0.00291943596675992,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1349,
+    "codebook_l2": 7.455132484436035,
+    "mse": 0.022135712206363678,
+    "lpips": 0.19017867743968964,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_32523.npz",
+   "frame": 4,
+   "cell": 4,
+   "orig_code": 6364,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5570,
+    "codebook_l2": 0.17828084528446198,
+    "mse": 1.4028171335667139e-06,
+    "lpips": 2.3811302526155487e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 830,
+    "codebook_l2": 0.23067761957645416,
+    "mse": 1.8519743889555684e-06,
+    "lpips": 2.7278612833470106e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5199,
+    "codebook_l2": 2.9078919887542725,
+    "mse": 5.8730489399749786e-05,
+    "lpips": 0.00122874416410923,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_23370.npz",
+   "frame": 11,
+   "cell": 3,
+   "orig_code": 2960,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 6329,
+    "codebook_l2": 0.2541671693325043,
+    "mse": 1.5658197298762389e-06,
+    "lpips": 6.183169898577034e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2108,
+    "codebook_l2": 0.31516653299331665,
+    "mse": 1.0109002687386237e-05,
+    "lpips": 0.0003022652817890048,
+    "other_frames_max_abs_diff": 1.7881393432617188e-07
+   },
+   "c_random": {
+    "code": 7183,
+    "codebook_l2": 2.9194350242614746,
+    "mse": 0.0002387948043178767,
+    "lpips": 0.003798756515607238,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_39161.npz",
+   "frame": 14,
+   "cell": 13,
+   "orig_code": 5348,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6388,
+    "codebook_l2": 0.9160676598548889,
+    "mse": 6.138144817668945e-05,
+    "lpips": 0.0015328064328059554,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1334,
+    "codebook_l2": 1.1128696203231812,
+    "mse": 0.00014425817062146962,
+    "lpips": 0.0027770879678428173,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 7604,
+    "codebook_l2": 2.8956732749938965,
+    "mse": 0.0014229710213840008,
+    "lpips": 0.022018790245056152,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_09691.npz",
+   "frame": 11,
+   "cell": 13,
+   "orig_code": 702,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7031,
+    "codebook_l2": 0.48061758279800415,
+    "mse": 1.124975096900016e-05,
+    "lpips": 0.0003294366179034114,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5952,
+    "codebook_l2": 0.5873737335205078,
+    "mse": 2.8702954296022654e-05,
+    "lpips": 0.0005843868711963296,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 7329,
+    "codebook_l2": 3.016038179397583,
+    "mse": 0.00024960661539807916,
+    "lpips": 0.006951252929866314,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_31813.npz",
+   "frame": 10,
+   "cell": 4,
+   "orig_code": 5491,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6058,
+    "codebook_l2": 0.3265692889690399,
+    "mse": 1.176890691567678e-06,
+    "lpips": 3.7450841773534194e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5616,
+    "codebook_l2": 0.3772806227207184,
+    "mse": 3.11317558043811e-06,
+    "lpips": 8.163911843439564e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 451,
+    "codebook_l2": 3.4641764163970947,
+    "mse": 0.00018432583601679653,
+    "lpips": 0.004370417445898056,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_22724.npz",
+   "frame": 4,
+   "cell": 9,
+   "orig_code": 7274,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 1373,
+    "codebook_l2": 0.8868994116783142,
+    "mse": 7.54634675104171e-06,
+    "lpips": 0.00030046963365748525,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7358,
+    "codebook_l2": 1.4287506341934204,
+    "mse": 6.424538878491148e-05,
+    "lpips": 0.0014336553867906332,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 395,
+    "codebook_l2": 8.509135246276855,
+    "mse": 0.0031832733657211065,
+    "lpips": 0.035082247108221054,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_20383.npz",
+   "frame": 9,
+   "cell": 14,
+   "orig_code": 5089,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 8028,
+    "codebook_l2": 0.4066922664642334,
+    "mse": 1.1885331332450733e-05,
+    "lpips": 0.0002106929459841922,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3271,
+    "codebook_l2": 0.5193522572517395,
+    "mse": 2.569041316746734e-05,
+    "lpips": 0.00045296165626496077,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6036,
+    "codebook_l2": 3.679216146469116,
+    "mse": 0.00015797276864759624,
+    "lpips": 0.011886809021234512,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_40793.npz",
+   "frame": 11,
+   "cell": 7,
+   "orig_code": 2426,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 566,
+    "codebook_l2": 0.39747533202171326,
+    "mse": 2.0379458874231204e-05,
+    "lpips": 0.0005317075992934406,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7865,
+    "codebook_l2": 0.5168986916542053,
+    "mse": 1.4024833944858983e-05,
+    "lpips": 0.000363311730325222,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1623,
+    "codebook_l2": 3.1664164066314697,
+    "mse": 0.00015494521358050406,
+    "lpips": 0.004934998229146004,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_28921.npz",
+   "frame": 10,
+   "cell": 14,
+   "orig_code": 6422,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 6329,
+    "codebook_l2": 0.20858699083328247,
+    "mse": 2.913344872013113e-07,
+    "lpips": 7.783924047544133e-06,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4119,
+    "codebook_l2": 0.2700473368167877,
+    "mse": 3.340400951401534e-07,
+    "lpips": 1.616213376109954e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1548,
+    "codebook_l2": 2.0012357234954834,
+    "mse": 8.16342253529001e-06,
+    "lpips": 0.00037465093191713095,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_30770.npz",
+   "frame": 3,
+   "cell": 4,
+   "orig_code": 5596,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 497,
+    "codebook_l2": 0.5673214793205261,
+    "mse": 6.097005098126829e-06,
+    "lpips": 0.0001364776981063187,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3558,
+    "codebook_l2": 1.114877700805664,
+    "mse": 6.44781903247349e-05,
+    "lpips": 0.0009889975190162659,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5212,
+    "codebook_l2": 11.375983238220215,
+    "mse": 0.004367796238511801,
+    "lpips": 0.051076434552669525,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_39412.npz",
+   "frame": 6,
+   "cell": 3,
+   "orig_code": 3094,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 4248,
+    "codebook_l2": 0.8353394865989685,
+    "mse": 0.0001694413658697158,
+    "lpips": 0.0017639794386923313,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2947,
+    "codebook_l2": 1.9491404294967651,
+    "mse": 0.0006457511335611343,
+    "lpips": 0.005457209423184395,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 488,
+    "codebook_l2": 12.872979164123535,
+    "mse": 0.007834392599761486,
+    "lpips": 0.07278671860694885,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_11877.npz",
+   "frame": 5,
+   "cell": 1,
+   "orig_code": 4043,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 2088,
+    "codebook_l2": 0.6552377939224243,
+    "mse": 0.0001331424282398075,
+    "lpips": 0.0012419067788869143,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4979,
+    "codebook_l2": 1.3799184560775757,
+    "mse": 0.0006018909043632448,
+    "lpips": 0.004180536605417728,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6462,
+    "codebook_l2": 8.038321495056152,
+    "mse": 0.007821932435035706,
+    "lpips": 0.06273777782917023,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_34608.npz",
+   "frame": 10,
+   "cell": 10,
+   "orig_code": 5002,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 5471,
+    "codebook_l2": 0.5459997653961182,
+    "mse": 2.4799024686217308e-05,
+    "lpips": 0.0007570755551569164,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4238,
+    "codebook_l2": 0.7083619832992554,
+    "mse": 4.48263599537313e-05,
+    "lpips": 0.0010170083260163665,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1465,
+    "codebook_l2": 2.5436105728149414,
+    "mse": 0.0004890088457614183,
+    "lpips": 0.008638042956590652,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_29724.npz",
+   "frame": 6,
+   "cell": 0,
+   "orig_code": 1346,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 2931,
+    "codebook_l2": 0.20008333027362823,
+    "mse": 1.6780707028374309e-06,
+    "lpips": 2.1296866179909557e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2105,
+    "codebook_l2": 0.25454023480415344,
+    "mse": 5.4447277761937585e-06,
+    "lpips": 5.918498936807737e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4970,
+    "codebook_l2": 2.6345953941345215,
+    "mse": 0.0001483165833633393,
+    "lpips": 0.0015649551060050726,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_07133.npz",
+   "frame": 6,
+   "cell": 2,
+   "orig_code": 3838,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1197,
+    "codebook_l2": 0.3959885537624359,
+    "mse": 7.386399374809116e-06,
+    "lpips": 0.00010115007899003103,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2413,
+    "codebook_l2": 0.6912351846694946,
+    "mse": 3.817426841123961e-05,
+    "lpips": 0.00032245865440927446,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5165,
+    "codebook_l2": 4.243772506713867,
+    "mse": 0.004420153796672821,
+    "lpips": 0.016878176480531693,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_15856.npz",
+   "frame": 8,
+   "cell": 9,
+   "orig_code": 2481,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6138,
+    "codebook_l2": 0.7283931970596313,
+    "mse": 4.5851913455408067e-05,
+    "lpips": 0.0006469347281381488,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7760,
+    "codebook_l2": 0.8709483742713928,
+    "mse": 0.00010849954560399055,
+    "lpips": 0.001440625754185021,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1569,
+    "codebook_l2": 2.251159429550171,
+    "mse": 0.0003192828153260052,
+    "lpips": 0.005004190374165773,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_09979.npz",
+   "frame": 8,
+   "cell": 7,
+   "orig_code": 3634,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6713,
+    "codebook_l2": 0.7275620102882385,
+    "mse": 4.429090768098831e-05,
+    "lpips": 0.0006466201157309115,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3113,
+    "codebook_l2": 0.8821067810058594,
+    "mse": 5.6645814765943214e-05,
+    "lpips": 0.000713252229616046,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3285,
+    "codebook_l2": 4.145805835723877,
+    "mse": 0.0010714128147810698,
+    "lpips": 0.015689369291067123,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_37112.npz",
+   "frame": 1,
+   "cell": 3,
+   "orig_code": 18,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 1802,
+    "codebook_l2": 0.20902544260025024,
+    "mse": 1.499184463682468e-06,
+    "lpips": 2.988865708175581e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1539,
+    "codebook_l2": 0.25151365995407104,
+    "mse": 1.2246455298736691e-06,
+    "lpips": 1.3251623386167921e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 963,
+    "codebook_l2": 2.854527711868286,
+    "mse": 0.00026791292475536466,
+    "lpips": 0.0032985061407089233,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_32424.npz",
+   "frame": 13,
+   "cell": 8,
+   "orig_code": 2629,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 6329,
+    "codebook_l2": 0.25808238983154297,
+    "mse": 3.518635821819771e-06,
+    "lpips": 0.00014379588537849486,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7699,
+    "codebook_l2": 0.34702199697494507,
+    "mse": 5.636933110508835e-06,
+    "lpips": 0.00014193481183610857,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 8035,
+    "codebook_l2": 3.04022216796875,
+    "mse": 0.0001376469008391723,
+    "lpips": 0.0020356103777885437,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_41067.npz",
+   "frame": 6,
+   "cell": 15,
+   "orig_code": 4420,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7299,
+    "codebook_l2": 0.8569924235343933,
+    "mse": 7.915645255707204e-06,
+    "lpips": 0.00020181539002805948,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6260,
+    "codebook_l2": 0.9403712749481201,
+    "mse": 4.687979526352137e-05,
+    "lpips": 0.0008332787547260523,
+    "other_frames_max_abs_diff": 1.7881393432617188e-07
+   },
+   "c_random": {
+    "code": 4144,
+    "codebook_l2": 1.4969048500061035,
+    "mse": 0.00031999486964195967,
+    "lpips": 0.004267662763595581,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_36475.npz",
+   "frame": 2,
+   "cell": 15,
+   "orig_code": 1507,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1398,
+    "codebook_l2": 0.2351914495229721,
+    "mse": 1.7942827525985194e-06,
+    "lpips": 7.024080696282908e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7699,
+    "codebook_l2": 0.27698418498039246,
+    "mse": 2.8682952688541263e-06,
+    "lpips": 6.879527063574642e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1213,
+    "codebook_l2": 2.8519575595855713,
+    "mse": 5.7203302276320755e-05,
+    "lpips": 0.0012131209950894117,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_15143.npz",
+   "frame": 0,
+   "cell": 1,
+   "orig_code": 4562,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6329,
+    "codebook_l2": 0.23878701031208038,
+    "mse": 1.7836700862972066e-06,
+    "lpips": 4.1579325625207275e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5616,
+    "codebook_l2": 0.30301618576049805,
+    "mse": 9.03788077266654e-07,
+    "lpips": 3.20294639095664e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6680,
+    "codebook_l2": 2.8259754180908203,
+    "mse": 3.88029329769779e-05,
+    "lpips": 0.001331851352006197,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_24288.npz",
+   "frame": 6,
+   "cell": 12,
+   "orig_code": 5219,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 490,
+    "codebook_l2": 0.23632611334323883,
+    "mse": 3.5658445085573476e-07,
+    "lpips": 8.732250535103958e-06,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5458,
+    "codebook_l2": 0.2966066598892212,
+    "mse": 1.0298149391019251e-06,
+    "lpips": 2.3450105800293386e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6059,
+    "codebook_l2": 9.358542442321777,
+    "mse": 0.0007752124220132828,
+    "lpips": 0.030778471380472183,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_22598.npz",
+   "frame": 11,
+   "cell": 7,
+   "orig_code": 7274,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 1373,
+    "codebook_l2": 0.8868994116783142,
+    "mse": 4.406660082167946e-05,
+    "lpips": 0.0015866199973970652,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7358,
+    "codebook_l2": 1.4287506341934204,
+    "mse": 0.00024257050245068967,
+    "lpips": 0.004643679596483707,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1778,
+    "codebook_l2": 8.04590129852295,
+    "mse": 0.007352125830948353,
+    "lpips": 0.06896312534809113,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_23101.npz",
+   "frame": 4,
+   "cell": 7,
+   "orig_code": 1327,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 7899,
+    "codebook_l2": 0.18898187577724457,
+    "mse": 7.266446004905447e-07,
+    "lpips": 1.2463160601328127e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7978,
+    "codebook_l2": 0.24474729597568512,
+    "mse": 1.3820107369610923e-06,
+    "lpips": 1.8659449779079296e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2776,
+    "codebook_l2": 2.6851625442504883,
+    "mse": 0.00020291788678150624,
+    "lpips": 0.002067909575998783,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_31823.npz",
+   "frame": 12,
+   "cell": 6,
+   "orig_code": 8028,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 5045,
+    "codebook_l2": 0.3486095666885376,
+    "mse": 9.135916116065346e-06,
+    "lpips": 9.796174708753824e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6659,
+    "codebook_l2": 0.4353870153427124,
+    "mse": 8.939235158322845e-06,
+    "lpips": 0.00013381536700762808,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 615,
+    "codebook_l2": 10.300517082214355,
+    "mse": 0.0034572649747133255,
+    "lpips": 0.023037079721689224,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_41370.npz",
+   "frame": 2,
+   "cell": 13,
+   "orig_code": 5945,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6422,
+    "codebook_l2": 0.2505449056625366,
+    "mse": 2.869233867386356e-06,
+    "lpips": 9.8659802461043e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4387,
+    "codebook_l2": 0.332071453332901,
+    "mse": 6.699573532387149e-06,
+    "lpips": 0.00033373781479895115,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4560,
+    "codebook_l2": 3.186399221420288,
+    "mse": 7.432750862790272e-05,
+    "lpips": 0.002856655977666378,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_38568.npz",
+   "frame": 2,
+   "cell": 3,
+   "orig_code": 3884,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7934,
+    "codebook_l2": 1.156494140625,
+    "mse": 6.260281224967912e-05,
+    "lpips": 0.0007120129885151982,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4685,
+    "codebook_l2": 2.0865554809570312,
+    "mse": 0.0006851134821772575,
+    "lpips": 0.005780012812465429,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4514,
+    "codebook_l2": 9.573787689208984,
+    "mse": 0.009372641332447529,
+    "lpips": 0.10105155408382416,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_07216.npz",
+   "frame": 5,
+   "cell": 9,
+   "orig_code": 7646,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 4840,
+    "codebook_l2": 0.8020997047424316,
+    "mse": 4.4712120143231004e-05,
+    "lpips": 0.0008742185891605914,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7403,
+    "codebook_l2": 1.03960382938385,
+    "mse": 5.1603594329208136e-05,
+    "lpips": 0.0010784585028886795,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 433,
+    "codebook_l2": 6.521378993988037,
+    "mse": 0.0016479979967698455,
+    "lpips": 0.030357956886291504,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_03015.npz",
+   "frame": 10,
+   "cell": 11,
+   "orig_code": 2357,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1928,
+    "codebook_l2": 0.3619004189968109,
+    "mse": 4.135992639930919e-06,
+    "lpips": 0.00014935739454813302,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6838,
+    "codebook_l2": 0.47459933161735535,
+    "mse": 5.02576949656941e-06,
+    "lpips": 8.525140583515167e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1571,
+    "codebook_l2": 3.290165901184082,
+    "mse": 0.00010383262269897386,
+    "lpips": 0.002547551179304719,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_16464.npz",
+   "frame": 4,
+   "cell": 6,
+   "orig_code": 5740,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 3064,
+    "codebook_l2": 0.2816125750541687,
+    "mse": 1.2234088899276685e-05,
+    "lpips": 0.00015887344488874078,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1791,
+    "codebook_l2": 0.33577990531921387,
+    "mse": 1.3374903574003838e-05,
+    "lpips": 0.00014778338663745672,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3723,
+    "codebook_l2": 2.324918270111084,
+    "mse": 0.00013893566210754216,
+    "lpips": 0.0026134029030799866,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_17355.npz",
+   "frame": 12,
+   "cell": 10,
+   "orig_code": 5246,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7301,
+    "codebook_l2": 0.8128520250320435,
+    "mse": 0.00011822297528851777,
+    "lpips": 0.00111520872451365,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6837,
+    "codebook_l2": 1.0477253198623657,
+    "mse": 0.0002658255980350077,
+    "lpips": 0.003160931868478656,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 552,
+    "codebook_l2": 1.4264678955078125,
+    "mse": 0.0004668426117859781,
+    "lpips": 0.004156527575105429,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_33540.npz",
+   "frame": 0,
+   "cell": 1,
+   "orig_code": 1948,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 2208,
+    "codebook_l2": 0.8281710743904114,
+    "mse": 4.704651655629277e-05,
+    "lpips": 0.000944302708376199,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7217,
+    "codebook_l2": 2.052239179611206,
+    "mse": 4.7191755584208295e-05,
+    "lpips": 0.001017158618196845,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6077,
+    "codebook_l2": 12.33112621307373,
+    "mse": 0.006480610929429531,
+    "lpips": 0.08136596530675888,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_03109.npz",
+   "frame": 14,
+   "cell": 11,
+   "orig_code": 2449,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 4882,
+    "codebook_l2": 0.8248040080070496,
+    "mse": 4.775065099238418e-05,
+    "lpips": 0.0012327567674219608,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 514,
+    "codebook_l2": 0.9996971487998962,
+    "mse": 5.427936412161216e-05,
+    "lpips": 0.001174098695628345,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6334,
+    "codebook_l2": 3.1358349323272705,
+    "mse": 0.0003337282396387309,
+    "lpips": 0.0102860601618886,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_32981.npz",
+   "frame": 0,
+   "cell": 4,
+   "orig_code": 7358,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 2906,
+    "codebook_l2": 0.711012601852417,
+    "mse": 3.725660644704476e-05,
+    "lpips": 0.0005460890242829919,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3019,
+    "codebook_l2": 1.3280287981033325,
+    "mse": 0.0002619318547658622,
+    "lpips": 0.0027819336391985416,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5814,
+    "codebook_l2": 7.423036098480225,
+    "mse": 0.003921424970030785,
+    "lpips": 0.0345284678041935,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_43118.npz",
+   "frame": 12,
+   "cell": 1,
+   "orig_code": 7735,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5471,
+    "codebook_l2": 0.7145882248878479,
+    "mse": 2.7895643142983317e-05,
+    "lpips": 0.0002857186191249639,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2759,
+    "codebook_l2": 1.0041494369506836,
+    "mse": 0.00041730323573574424,
+    "lpips": 0.0020380928181111813,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6727,
+    "codebook_l2": 3.307286024093628,
+    "mse": 0.0002322187356185168,
+    "lpips": 0.0055974675342440605,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_02127.npz",
+   "frame": 0,
+   "cell": 4,
+   "orig_code": 6691,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6003,
+    "codebook_l2": 0.2377423346042633,
+    "mse": 1.0308798437108635e-06,
+    "lpips": 5.0621601985767484e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7418,
+    "codebook_l2": 0.27299943566322327,
+    "mse": 9.471101520830416e-07,
+    "lpips": 2.9147491659387015e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6562,
+    "codebook_l2": 2.63073992729187,
+    "mse": 5.1922223065048456e-05,
+    "lpips": 0.0015016271499916911,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_29740.npz",
+   "frame": 6,
+   "cell": 5,
+   "orig_code": 2284,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1906,
+    "codebook_l2": 0.9658632874488831,
+    "mse": 5.650561070069671e-05,
+    "lpips": 0.0008494189823977649,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3222,
+    "codebook_l2": 1.147157907485962,
+    "mse": 6.0134989325888455e-05,
+    "lpips": 0.0006938924780115485,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3263,
+    "codebook_l2": 3.3483850955963135,
+    "mse": 0.0011062019038945436,
+    "lpips": 0.013393836095929146,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_22690.npz",
+   "frame": 4,
+   "cell": 10,
+   "orig_code": 3156,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 3405,
+    "codebook_l2": 0.4035259783267975,
+    "mse": 1.8976568753714673e-05,
+    "lpips": 0.0004122769460082054,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2129,
+    "codebook_l2": 0.5663254261016846,
+    "mse": 1.512010203441605e-05,
+    "lpips": 0.0003867439809255302,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3682,
+    "codebook_l2": 7.6012797355651855,
+    "mse": 0.001212271279655397,
+    "lpips": 0.017722124233841896,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_33054.npz",
+   "frame": 14,
+   "cell": 8,
+   "orig_code": 735,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 3938,
+    "codebook_l2": 0.15650613605976105,
+    "mse": 1.4883432868373347e-06,
+    "lpips": 4.0873830585042015e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4876,
+    "codebook_l2": 0.22505052387714386,
+    "mse": 3.968553755839821e-06,
+    "lpips": 0.00011466932483017445,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2409,
+    "codebook_l2": 2.691129684448242,
+    "mse": 0.0002732583961915225,
+    "lpips": 0.0032825428061187267,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_33268.npz",
+   "frame": 9,
+   "cell": 13,
+   "orig_code": 6931,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 5699,
+    "codebook_l2": 0.27101853489875793,
+    "mse": 1.7267182101932121e-06,
+    "lpips": 0.00011886357970070094,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4123,
+    "codebook_l2": 0.32411283254623413,
+    "mse": 8.606386359133467e-07,
+    "lpips": 4.072783121955581e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1393,
+    "codebook_l2": 3.6679532527923584,
+    "mse": 0.00010315571853425354,
+    "lpips": 0.0034973016008734703,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_18622.npz",
+   "frame": 14,
+   "cell": 6,
+   "orig_code": 6759,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 148,
+    "codebook_l2": 0.6357238292694092,
+    "mse": 7.885738159529865e-05,
+    "lpips": 0.0010865336516872048,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3299,
+    "codebook_l2": 0.7953473329544067,
+    "mse": 8.022023394005373e-05,
+    "lpips": 0.0007152289617806673,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2270,
+    "codebook_l2": 2.360097885131836,
+    "mse": 0.0005680473404936492,
+    "lpips": 0.004221964627504349,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_03287.npz",
+   "frame": 6,
+   "cell": 14,
+   "orig_code": 3077,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 3335,
+    "codebook_l2": 0.36945825815200806,
+    "mse": 1.98176303456421e-06,
+    "lpips": 6.91280874889344e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7634,
+    "codebook_l2": 0.4796443283557892,
+    "mse": 4.838080258195987e-06,
+    "lpips": 0.00016055654850788414,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5924,
+    "codebook_l2": 6.6157073974609375,
+    "mse": 0.0008986205793917179,
+    "lpips": 0.014346079900860786,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_15731.npz",
+   "frame": 7,
+   "cell": 0,
+   "orig_code": 2400,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 7899,
+    "codebook_l2": 0.1671776920557022,
+    "mse": 9.40051108955231e-07,
+    "lpips": 2.3673645046073943e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1398,
+    "codebook_l2": 0.23070243000984192,
+    "mse": 1.0762759075078066e-06,
+    "lpips": 2.1983138140058145e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2957,
+    "codebook_l2": 2.695754051208496,
+    "mse": 0.00012639971100725234,
+    "lpips": 0.0037235207855701447,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_44208.npz",
+   "frame": 7,
+   "cell": 5,
+   "orig_code": 1802,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 241,
+    "codebook_l2": 0.15330475568771362,
+    "mse": 4.845691137234098e-07,
+    "lpips": 8.337791769008618e-06,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6681,
+    "codebook_l2": 0.2160874903202057,
+    "mse": 1.153641960627283e-06,
+    "lpips": 1.995482853089925e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 8165,
+    "codebook_l2": 2.812617063522339,
+    "mse": 5.767968104919419e-05,
+    "lpips": 0.0017284681089222431,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_26216.npz",
+   "frame": 11,
+   "cell": 3,
+   "orig_code": 1197,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 3838,
+    "codebook_l2": 0.3959885537624359,
+    "mse": 2.5704835024953354e-06,
+    "lpips": 5.189832882024348e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2903,
+    "codebook_l2": 0.6862823963165283,
+    "mse": 4.82008090330055e-06,
+    "lpips": 0.00010347625357098877,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4726,
+    "codebook_l2": 4.067751884460449,
+    "mse": 0.0003430465585552156,
+    "lpips": 0.00436526071280241,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_00478.npz",
+   "frame": 7,
+   "cell": 6,
+   "orig_code": 3579,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7259,
+    "codebook_l2": 0.6789568066596985,
+    "mse": 5.85695197514724e-05,
+    "lpips": 0.0008144315215758979,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3232,
+    "codebook_l2": 0.8577143549919128,
+    "mse": 5.6401673646178097e-05,
+    "lpips": 0.0014703786000609398,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5449,
+    "codebook_l2": 1.7762784957885742,
+    "mse": 0.00020967463206034154,
+    "lpips": 0.006751058157533407,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_43063.npz",
+   "frame": 13,
+   "cell": 15,
+   "orig_code": 4562,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6329,
+    "codebook_l2": 0.23878701031208038,
+    "mse": 9.754576240084134e-07,
+    "lpips": 1.421111483068671e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5616,
+    "codebook_l2": 0.30301618576049805,
+    "mse": 7.279436431417707e-07,
+    "lpips": 1.7065496649593115e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4323,
+    "codebook_l2": 1.7033920288085938,
+    "mse": 4.198484748485498e-05,
+    "lpips": 0.000546795956324786,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_02203.npz",
+   "frame": 2,
+   "cell": 2,
+   "orig_code": 1,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 2978,
+    "codebook_l2": 0.42914339900016785,
+    "mse": 4.377503501018509e-06,
+    "lpips": 0.00013598008081316948,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6595,
+    "codebook_l2": 0.6475250124931335,
+    "mse": 1.3053835573373362e-05,
+    "lpips": 0.0003263875551056117,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 6529,
+    "codebook_l2": 6.3331618309021,
+    "mse": 0.0002493562060408294,
+    "lpips": 0.0067964703775942326,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_21651.npz",
+   "frame": 7,
+   "cell": 2,
+   "orig_code": 5520,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 5417,
+    "codebook_l2": 1.061257004737854,
+    "mse": 0.00013598226360045373,
+    "lpips": 0.002296972554177046,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6630,
+    "codebook_l2": 1.9421135187149048,
+    "mse": 0.0002033835626207292,
+    "lpips": 0.002173234708607197,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2911,
+    "codebook_l2": 8.220149040222168,
+    "mse": 0.007606699597090483,
+    "lpips": 0.037705469876527786,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_34754.npz",
+   "frame": 3,
+   "cell": 6,
+   "orig_code": 294,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 1819,
+    "codebook_l2": 0.3767456114292145,
+    "mse": 1.258484826394124e-05,
+    "lpips": 0.0003423476591706276,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4509,
+    "codebook_l2": 0.4677479565143585,
+    "mse": 2.1447667677421123e-05,
+    "lpips": 0.00030213838908821344,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5015,
+    "codebook_l2": 2.8739676475524902,
+    "mse": 0.000268198229605332,
+    "lpips": 0.005394392181187868,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_12496.npz",
+   "frame": 12,
+   "cell": 13,
+   "orig_code": 2726,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5448,
+    "codebook_l2": 0.287580668926239,
+    "mse": 3.483266027615173e-06,
+    "lpips": 9.415860404260457e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2550,
+    "codebook_l2": 0.3579697608947754,
+    "mse": 5.243609848548658e-06,
+    "lpips": 0.00015108624938875437,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5221,
+    "codebook_l2": 2.6157970428466797,
+    "mse": 9.244377724826336e-05,
+    "lpips": 0.002394917421042919,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_29310.npz",
+   "frame": 2,
+   "cell": 0,
+   "orig_code": 4246,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5299,
+    "codebook_l2": 0.4254092872142792,
+    "mse": 2.4654159460624214e-06,
+    "lpips": 7.634724897798151e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2712,
+    "codebook_l2": 0.5463262796401978,
+    "mse": 2.8638994990615174e-05,
+    "lpips": 0.0006109070964157581,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 7093,
+    "codebook_l2": 3.2605743408203125,
+    "mse": 0.0004397667944431305,
+    "lpips": 0.005424101371318102,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_21043.npz",
+   "frame": 10,
+   "cell": 13,
+   "orig_code": 5900,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 3780,
+    "codebook_l2": 0.7869312763214111,
+    "mse": 7.826036744518206e-05,
+    "lpips": 0.0015115165151655674,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 3112,
+    "codebook_l2": 1.2703464031219482,
+    "mse": 0.00024221497005783021,
+    "lpips": 0.0046238042414188385,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5535,
+    "codebook_l2": 5.185920238494873,
+    "mse": 0.002328566275537014,
+    "lpips": 0.04323052987456322,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_41269.npz",
+   "frame": 13,
+   "cell": 12,
+   "orig_code": 3852,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 71,
+    "codebook_l2": 0.452808141708374,
+    "mse": 1.0296067557646893e-05,
+    "lpips": 0.00023190292995423079,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6851,
+    "codebook_l2": 0.5793254971504211,
+    "mse": 2.0749488612636924e-05,
+    "lpips": 0.0007197245140559971,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4899,
+    "codebook_l2": 2.552262783050537,
+    "mse": 0.0004608095623552799,
+    "lpips": 0.009396776556968689,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_03523.npz",
+   "frame": 4,
+   "cell": 6,
+   "orig_code": 4149,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 2013,
+    "codebook_l2": 0.874279260635376,
+    "mse": 0.0001046893885359168,
+    "lpips": 0.002337814774364233,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7039,
+    "codebook_l2": 1.0409361124038696,
+    "mse": 8.270240505225956e-05,
+    "lpips": 0.0014784189406782389,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4573,
+    "codebook_l2": 3.092741012573242,
+    "mse": 0.0003270033630542457,
+    "lpips": 0.004990923218429089,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_22244.npz",
+   "frame": 4,
+   "cell": 0,
+   "orig_code": 1250,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 4494,
+    "codebook_l2": 0.5577719211578369,
+    "mse": 1.072851136996178e-05,
+    "lpips": 0.000234107457799837,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5891,
+    "codebook_l2": 0.786658525466919,
+    "mse": 1.2488988431869075e-05,
+    "lpips": 0.00021750215091742575,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 449,
+    "codebook_l2": 4.052421569824219,
+    "mse": 0.0004985693376511335,
+    "lpips": 0.008317339234054089,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_01818.npz",
+   "frame": 11,
+   "cell": 7,
+   "orig_code": 1336,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7304,
+    "codebook_l2": 0.42397886514663696,
+    "mse": 7.181302407843759e-06,
+    "lpips": 0.0001371587859466672,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6572,
+    "codebook_l2": 0.5294135212898254,
+    "mse": 1.4339452718559187e-05,
+    "lpips": 0.00034456103458069265,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3172,
+    "codebook_l2": 2.130553722381592,
+    "mse": 0.00010772174573503435,
+    "lpips": 0.002312846714630723,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_16407.npz",
+   "frame": 8,
+   "cell": 11,
+   "orig_code": 134,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7249,
+    "codebook_l2": 0.5509535074234009,
+    "mse": 9.08163347048685e-05,
+    "lpips": 0.0013156741624698043,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 2684,
+    "codebook_l2": 0.6863580942153931,
+    "mse": 3.842687146971002e-05,
+    "lpips": 0.0008338934858329594,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2555,
+    "codebook_l2": 3.13810396194458,
+    "mse": 0.001596629386767745,
+    "lpips": 0.01275061909109354,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_14112.npz",
+   "frame": 8,
+   "cell": 13,
+   "orig_code": 3012,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 241,
+    "codebook_l2": 0.17345739901065826,
+    "mse": 1.4033189188467077e-07,
+    "lpips": 3.8307643990265206e-06,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6329,
+    "codebook_l2": 0.2375316470861435,
+    "mse": 4.7032398242663476e-07,
+    "lpips": 9.30867827264592e-06,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5111,
+    "codebook_l2": 2.7614970207214355,
+    "mse": 3.32723357132636e-05,
+    "lpips": 0.0007955306209623814,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_03317.npz",
+   "frame": 13,
+   "cell": 2,
+   "orig_code": 7627,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 128,
+    "codebook_l2": 0.8799690008163452,
+    "mse": 7.166033174144104e-05,
+    "lpips": 0.0006104977801442146,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4720,
+    "codebook_l2": 1.3546749353408813,
+    "mse": 8.683299529366195e-05,
+    "lpips": 0.0014885501004755497,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2588,
+    "codebook_l2": 5.529019832611084,
+    "mse": 0.007045531179755926,
+    "lpips": 0.03402275964617729,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_38110.npz",
+   "frame": 1,
+   "cell": 10,
+   "orig_code": 6691,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6003,
+    "codebook_l2": 0.2377423346042633,
+    "mse": 2.349606120333192e-06,
+    "lpips": 6.948079681023955e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7418,
+    "codebook_l2": 0.27299943566322327,
+    "mse": 1.7209153156727552e-05,
+    "lpips": 0.0002702225756365806,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4848,
+    "codebook_l2": 7.627460479736328,
+    "mse": 0.0012999530881643295,
+    "lpips": 0.022193625569343567,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_08431.npz",
+   "frame": 4,
+   "cell": 8,
+   "orig_code": 549,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 4849,
+    "codebook_l2": 0.6772677302360535,
+    "mse": 1.8695580365601927e-05,
+    "lpips": 0.0007021058117970824,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4754,
+    "codebook_l2": 0.7929885983467102,
+    "mse": 1.4719967111886945e-05,
+    "lpips": 0.00028909649699926376,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4083,
+    "codebook_l2": 1.9989211559295654,
+    "mse": 0.00014059169916436076,
+    "lpips": 0.0020644227042794228,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_00765.npz",
+   "frame": 5,
+   "cell": 13,
+   "orig_code": 7097,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7720,
+    "codebook_l2": 0.6345800757408142,
+    "mse": 3.857345654978417e-05,
+    "lpips": 0.0008721481426618993,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6714,
+    "codebook_l2": 0.7438663244247437,
+    "mse": 7.072505832184106e-05,
+    "lpips": 0.001478551304899156,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2787,
+    "codebook_l2": 2.171769380569458,
+    "mse": 0.0001840878394432366,
+    "lpips": 0.0035686418414115906,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_24869.npz",
+   "frame": 13,
+   "cell": 11,
+   "orig_code": 7491,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 5810,
+    "codebook_l2": 0.7764458060264587,
+    "mse": 9.393232176080346e-05,
+    "lpips": 0.0015733217587694526,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7168,
+    "codebook_l2": 0.9954113364219666,
+    "mse": 0.00014633165847044438,
+    "lpips": 0.0018266956321895123,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4153,
+    "codebook_l2": 3.1970365047454834,
+    "mse": 0.000541793298907578,
+    "lpips": 0.012540718540549278,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_32455.npz",
+   "frame": 1,
+   "cell": 12,
+   "orig_code": 152,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 5945,
+    "codebook_l2": 0.37103721499443054,
+    "mse": 1.1686764992191456e-05,
+    "lpips": 0.00027119205333292484,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6765,
+    "codebook_l2": 0.4365409016609192,
+    "mse": 1.8914492102339864e-05,
+    "lpips": 0.0004097982309758663,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 2483,
+    "codebook_l2": 1.5115445852279663,
+    "mse": 3.661094160634093e-05,
+    "lpips": 0.0009060925804078579,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_06623.npz",
+   "frame": 6,
+   "cell": 13,
+   "orig_code": 1522,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 2155,
+    "codebook_l2": 0.510402262210846,
+    "mse": 6.853111244708998e-06,
+    "lpips": 0.00025896437000483274,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4178,
+    "codebook_l2": 0.603983998298645,
+    "mse": 3.0799823434790596e-05,
+    "lpips": 0.0014966470189392567,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1773,
+    "codebook_l2": 2.806476593017578,
+    "mse": 0.00012321581016294658,
+    "lpips": 0.005144370719790459,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_10461.npz",
+   "frame": 7,
+   "cell": 11,
+   "orig_code": 1087,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 924,
+    "codebook_l2": 0.6906340718269348,
+    "mse": 9.509722440270707e-05,
+    "lpips": 0.0018020535353571177,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1210,
+    "codebook_l2": 0.787443995475769,
+    "mse": 0.00010495120659470558,
+    "lpips": 0.002234333660453558,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4470,
+    "codebook_l2": 2.5996928215026855,
+    "mse": 0.0003447490162216127,
+    "lpips": 0.008616209030151367,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_08435.npz",
+   "frame": 0,
+   "cell": 6,
+   "orig_code": 4399,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 3837,
+    "codebook_l2": 0.8215972781181335,
+    "mse": 9.514624252915382e-05,
+    "lpips": 0.0013441928895190358,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1902,
+    "codebook_l2": 1.3707152605056763,
+    "mse": 0.00040766221354715526,
+    "lpips": 0.00713586900383234,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 8099,
+    "codebook_l2": 5.521077632904053,
+    "mse": 0.004558096174150705,
+    "lpips": 0.0520222932100296,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_33056.npz",
+   "frame": 6,
+   "cell": 14,
+   "orig_code": 490,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6364,
+    "codebook_l2": 0.22645513713359833,
+    "mse": 9.29741133859352e-07,
+    "lpips": 1.7565653251949698e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1539,
+    "codebook_l2": 0.2777629494667053,
+    "mse": 2.1827233922522282e-06,
+    "lpips": 4.335716585046612e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5016,
+    "codebook_l2": 3.0034613609313965,
+    "mse": 3.4851454984163865e-05,
+    "lpips": 0.0007486959802918136,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_24098.npz",
+   "frame": 9,
+   "cell": 8,
+   "orig_code": 1539,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7978,
+    "codebook_l2": 0.19521726667881012,
+    "mse": 2.402614427410299e-06,
+    "lpips": 5.344611417967826e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1507,
+    "codebook_l2": 0.26559269428253174,
+    "mse": 8.709087524039205e-06,
+    "lpips": 0.00018298764189239591,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5054,
+    "codebook_l2": 5.218965530395508,
+    "mse": 0.0007201404077932239,
+    "lpips": 0.01252026204019785,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_31257.npz",
+   "frame": 6,
+   "cell": 13,
+   "orig_code": 6422,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 6329,
+    "codebook_l2": 0.20858699083328247,
+    "mse": 4.134461448757065e-07,
+    "lpips": 1.1573805750231259e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4119,
+    "codebook_l2": 0.2700473368167877,
+    "mse": 4.3653830061884946e-07,
+    "lpips": 2.4658695110701956e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 5003,
+    "codebook_l2": 3.0200445652008057,
+    "mse": 2.7774511181632988e-05,
+    "lpips": 0.0014111283235251904,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_05288.npz",
+   "frame": 4,
+   "cell": 1,
+   "orig_code": 937,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 3210,
+    "codebook_l2": 0.4763883650302887,
+    "mse": 6.411051799659617e-06,
+    "lpips": 0.00013460335321724415,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 1876,
+    "codebook_l2": 0.5304352641105652,
+    "mse": 3.178542783643934e-06,
+    "lpips": 7.657749665668234e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 7225,
+    "codebook_l2": 5.267604827880859,
+    "mse": 0.00025494350120425224,
+    "lpips": 0.004108157940208912,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_05700.npz",
+   "frame": 8,
+   "cell": 2,
+   "orig_code": 7301,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 552,
+    "codebook_l2": 0.7597998380661011,
+    "mse": 8.701273327460513e-05,
+    "lpips": 0.0008050939068198204,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 7543,
+    "codebook_l2": 0.9061455726623535,
+    "mse": 0.00029296037973836064,
+    "lpips": 0.0019085698295384645,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3136,
+    "codebook_l2": 1.9546741247177124,
+    "mse": 0.0020376190077513456,
+    "lpips": 0.009939414449036121,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_01534.npz",
+   "frame": 14,
+   "cell": 8,
+   "orig_code": 3985,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7342,
+    "codebook_l2": 0.7890037298202515,
+    "mse": 0.00016984139801934361,
+    "lpips": 0.002402128651738167,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 8003,
+    "codebook_l2": 0.8790467381477356,
+    "mse": 6.540253525599837e-05,
+    "lpips": 0.0008485188591293991,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3473,
+    "codebook_l2": 1.7335753440856934,
+    "mse": 0.00021029985509812832,
+    "lpips": 0.003477246267721057,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_26201.npz",
+   "frame": 1,
+   "cell": 11,
+   "orig_code": 1098,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 1154,
+    "codebook_l2": 0.21416796743869781,
+    "mse": 1.679792831055238e-06,
+    "lpips": 2.2701868147123605e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 5854,
+    "codebook_l2": 0.2551315128803253,
+    "mse": 1.221500610881776e-06,
+    "lpips": 3.965523501392454e-05,
+    "other_frames_max_abs_diff": 1.7881393432617188e-07
+   },
+   "c_random": {
+    "code": 4634,
+    "codebook_l2": 2.9339897632598877,
+    "mse": 0.00012272465392015874,
+    "lpips": 0.0028668204322457314,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_43760.npz",
+   "frame": 4,
+   "cell": 15,
+   "orig_code": 5945,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 6422,
+    "codebook_l2": 0.2505449056625366,
+    "mse": 4.7551765192110906e-07,
+    "lpips": 8.996709766506683e-06,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4387,
+    "codebook_l2": 0.332071453332901,
+    "mse": 6.012436415403499e-07,
+    "lpips": 2.7307276468491182e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 4574,
+    "codebook_l2": 7.419565677642822,
+    "mse": 7.226516027003527e-05,
+    "lpips": 0.009451884776353836,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_36265.npz",
+   "frame": 14,
+   "cell": 1,
+   "orig_code": 1922,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 7125,
+    "codebook_l2": 1.096533179283142,
+    "mse": 0.0002471113984938711,
+    "lpips": 0.0034555543679744005,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 8022,
+    "codebook_l2": 1.6826599836349487,
+    "mse": 0.00044920374057255685,
+    "lpips": 0.008716671727597713,
+    "other_frames_max_abs_diff": 1.7881393432617188e-07
+   },
+   "c_random": {
+    "code": 8075,
+    "codebook_l2": 11.221619606018066,
+    "mse": 0.010485826060175896,
+    "lpips": 0.07389257848262787,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_36117.npz",
+   "frame": 4,
+   "cell": 13,
+   "orig_code": 6681,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 5570,
+    "codebook_l2": 0.2136865109205246,
+    "mse": 3.3448611702624476e-07,
+    "lpips": 1.3372519788390491e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6329,
+    "codebook_l2": 0.26274794340133667,
+    "mse": 6.696659511362668e-07,
+    "lpips": 1.595340290805325e-05,
+    "other_frames_max_abs_diff": 1.7881393432617188e-07
+   },
+   "c_random": {
+    "code": 1473,
+    "codebook_l2": 2.769442558288574,
+    "mse": 2.5141735022771172e-05,
+    "lpips": 0.0008857205975800753,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_26258.npz",
+   "frame": 10,
+   "cell": 6,
+   "orig_code": 1079,
+   "n_zero_dist_duplicates": 0,
+   "a_nn1": {
+    "code": 3351,
+    "codebook_l2": 0.47059571743011475,
+    "mse": 1.5581677871523425e-05,
+    "lpips": 0.0003141184279229492,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 6965,
+    "codebook_l2": 0.5345072150230408,
+    "mse": 8.737367352296133e-06,
+    "lpips": 0.0002965249586850405,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 3506,
+    "codebook_l2": 3.480574607849121,
+    "mse": 0.0008261122275143862,
+    "lpips": 0.01457686722278595,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  },
+  {
+   "clip": "/home/avid/gen_air/bair_preprocessed/train/traj_27460.npz",
+   "frame": 5,
+   "cell": 15,
+   "orig_code": 6422,
+   "n_zero_dist_duplicates": -1,
+   "a_nn1": {
+    "code": 6329,
+    "codebook_l2": 0.20858699083328247,
+    "mse": 3.8154666981427e-07,
+    "lpips": 9.10391281649936e-06,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "b_nn10": {
+    "code": 4119,
+    "codebook_l2": 0.2700473368167877,
+    "mse": 8.831647733131831e-07,
+    "lpips": 2.3144661099649966e-05,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   },
+   "c_random": {
+    "code": 1726,
+    "codebook_l2": 3.0199546813964844,
+    "mse": 3.776633820962161e-05,
+    "lpips": 0.0010641603730618954,
+    "other_frames_max_abs_diff": 2.384185791015625e-07
+   }
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "split": "dev",
+ "n_tokens": 519120,
+ "top_fraction": 0.2,
+ "top_k_tokens": 103824,
+ "total_g_plus": 225065.421875,
+ "share_of_g_plus_in_top20pct": 0.722080647945404,
+ "frac_tokens_with_g_positive": 0.6123401140391431,
+ "threshold": 0.5,
+ "plan_A_prime": "go",
+ "share_top20pct_frames_1_to_14_only": 0.7250334024429321,
+ "frac_of_top20pct_tokens_that_changed_vs_prev": 0.9231381466742468,
+ "frac_of_all_tokens_that_changed_vs_prev": 0.7039681163727627
+}

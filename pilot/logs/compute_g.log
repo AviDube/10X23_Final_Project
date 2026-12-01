@@ -1,0 +1,135 @@
+64/2163 windows, 1s, eta 19s
+64/512 windows, 0s, eta 2s
+{
+ "dev_fp32_seconds": 16.92561960220337,
+ "bf16_vs_fp32_on_512_dev_windows": {
+  "pearson_g": 0.9989496324608714,
+  "mean_abs_diff_g": 0.0315791480243206,
+  "mean_g_fp32": 0.2555526793003082,
+  "mean_g_bf16": 0.25540095567703247,
+  "top20_overlap": 0.9786783854166666
+ },
+ "dev_cache_vs_diagnostic_token_agreement": 0.9968523655416859,
+ "dev_g_fp32_vs_diagnostic_g_pearson": 0.9962240141812472
+}
+/home/avid/gen_air/iVideoGPT/pilot/compute_g.py:47: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  ac = torch.from_numpy(np.asarray(actions_np[i:i + bs])).to(device)
+128/12800 windows, 0s, eta 40s
+[g] 12800/616515 windows, 41s
+128/12800 windows, 0s, eta 40s
+[g] 25600/616515 windows, 81s
+128/12800 windows, 0s, eta 40s
+[g] 38400/616515 windows, 122s
+128/12800 windows, 0s, eta 40s
+[g] 51200/616515 windows, 162s
+128/12800 windows, 0s, eta 40s
+[g] 64000/616515 windows, 203s
+128/12800 windows, 0s, eta 41s
+[g] 76800/616515 windows, 244s
+128/12800 windows, 0s, eta 40s
+[g] 89600/616515 windows, 284s
+128/12800 windows, 0s, eta 40s
+[g] 102400/616515 windows, 325s
+128/12800 windows, 0s, eta 40s
+[g] 115200/616515 windows, 365s
+128/12800 windows, 0s, eta 40s
+[g] 128000/616515 windows, 406s
+128/12800 windows, 0s, eta 40s
+[g] 140800/616515 windows, 447s
+128/12800 windows, 0s, eta 40s
+[g] 153600/616515 windows, 487s
+128/12800 windows, 0s, eta 40s
+[g] 166400/616515 windows, 528s
+128/12800 windows, 0s, eta 40s
+[g] 179200/616515 windows, 568s
+128/12800 windows, 0s, eta 40s
+[g] 192000/616515 windows, 609s
+128/12800 windows, 0s, eta 40s
+[g] 204800/616515 windows, 649s
+128/12800 windows, 0s, eta 40s
+[g] 217600/616515 windows, 690s
+128/12800 windows, 0s, eta 40s
+[g] 230400/616515 windows, 731s
+128/12800 windows, 0s, eta 40s
+[g] 243200/616515 windows, 771s
+128/12800 windows, 0s, eta 40s
+[g] 256000/616515 windows, 812s
+128/12800 windows, 0s, eta 40s
+[g] 268800/616515 windows, 852s
+128/12800 windows, 0s, eta 40s
+[g] 281600/616515 windows, 893s
+128/12800 windows, 0s, eta 40s
+[g] 294400/616515 windows, 933s
+128/12800 windows, 0s, eta 40s
+[g] 307200/616515 windows, 974s
+128/12800 windows, 0s, eta 40s
+[g] 320000/616515 windows, 1014s
+128/12800 windows, 0s, eta 40s
+[g] 332800/616515 windows, 1055s
+128/12800 windows, 0s, eta 40s
+[g] 345600/616515 windows, 1096s
+128/12800 windows, 0s, eta 40s
+[g] 358400/616515 windows, 1136s
+128/12800 windows, 0s, eta 40s
+[g] 371200/616515 windows, 1177s
+128/12800 windows, 0s, eta 40s
+[g] 384000/616515 windows, 1217s
+128/12800 windows, 0s, eta 40s
+[g] 396800/616515 windows, 1258s
+128/12800 windows, 0s, eta 40s
+[g] 409600/616515 windows, 1298s
+128/12800 windows, 0s, eta 40s
+[g] 422400/616515 windows, 1339s
+128/12800 windows, 0s, eta 40s
+[g] 435200/616515 windows, 1379s
+128/12800 windows, 0s, eta 40s
+[g] 448000/616515 windows, 1420s
+128/12800 windows, 0s, eta 40s
+[g] 460800/616515 windows, 1461s
+128/12800 windows, 0s, eta 40s
+[g] 473600/616515 windows, 1501s
+128/12800 windows, 0s, eta 40s
+[g] 486400/616515 windows, 1542s
+128/12800 windows, 0s, eta 40s
+[g] 499200/616515 windows, 1582s
+128/12800 windows, 0s, eta 40s
+[g] 512000/616515 windows, 1623s
+128/12800 windows, 0s, eta 40s
+[g] 524800/616515 windows, 1663s
+128/12800 windows, 0s, eta 40s
+[g] 537600/616515 windows, 1704s
+128/12800 windows, 0s, eta 40s
+[g] 550400/616515 windows, 1744s
+128/12800 windows, 0s, eta 40s
+[g] 563200/616515 windows, 1785s
+128/12800 windows, 0s, eta 40s
+[g] 576000/616515 windows, 1826s
+128/12800 windows, 0s, eta 40s
+[g] 588800/616515 windows, 1866s
+128/12800 windows, 0s, eta 40s
+[g] 601600/616515 windows, 1907s
+128/12800 windows, 0s, eta 40s
+[g] 614400/616515 windows, 1947s
+128/2115 windows, 0s, eta 6s
+[g] 616515/616515 windows, 1954s
+{
+ "dev_fp32_seconds": 16.92561960220337,
+ "bf16_vs_fp32_on_512_dev_windows": {
+  "pearson_g": 0.9989496324608714,
+  "mean_abs_diff_g": 0.0315791480243206,
+  "mean_g_fp32": 0.2555526793003082,
+  "mean_g_bf16": 0.25540095567703247,
+  "top20_overlap": 0.9786783854166666
+ },
+ "dev_cache_vs_diagnostic_token_agreement": 0.9968523655416859,
+ "dev_g_fp32_vs_diagnostic_g_pearson": 0.9962240141812472,
+ "train_seconds": 1953.995174407959,
+ "n_train_windows": 616515,
+ "n_train_tokens": 147963600,
+ "mean_g_plus_fp32": 0.4431197714872542,
+ "autocast": "bf16 (training windows)",
+ "label": "PILOT ONLY: g from official BAIR act-free and act-cond checkpoints",
+ "mean_g_plus": 0.4431197502261993,
+ "lambda": 2.256726312671755,
+ "mean_g": 0.25948420468363026
+}

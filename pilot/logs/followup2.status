@@ -1,0 +1,9 @@
+weighted_unnorm_lam0.5 train rc=0
+weighted_unnorm_lam0.5 eval 2500 rc=0
+weighted_unnorm_lam0.5 eval 5000 rc=0
+weighted_unnorm_lam0.5 eval 10000 rc=0
+weighted_anneal_lam0.5 train rc=0
+weighted_anneal_lam0.5 eval 2500 rc=0
+weighted_anneal_lam0.5 eval 5000 rc=0
+weighted_anneal_lam0.5 eval 10000 rc=0
+ALL_DONE

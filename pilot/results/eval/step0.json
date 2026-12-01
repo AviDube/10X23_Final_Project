@@ -1,0 +1,21 @@
+{
+ "loss_top20": 5.763046180407207,
+ "loss_rest": 4.016157771746318,
+ "loss_all": 4.36553546778361,
+ "gain_all": -2.3255035181681314,
+ "gain_top20": -2.253714854796727,
+ "shuf_gap_all": 0.0,
+ "shuf_gap_top20": 0.0,
+ "psnr_true": 16.00145721435547,
+ "lpips_true": 0.1664917767047882,
+ "psnr_shuf": 16.00145721435547,
+ "lpips_shuf": 0.1664917767047882,
+ "name": "step0",
+ "ckpt": null,
+ "n_eval": 1000,
+ "n_gen": 200,
+ "lpips_impl": "pip lpips 0.1.4 vgg",
+ "gen_seed": 0,
+ "eval_subset_seed": 0,
+ "shuffle_perm_seed": 0
+}

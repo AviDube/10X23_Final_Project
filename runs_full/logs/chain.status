@@ -1,0 +1,31 @@
+11-18 12:18:47 chain start
+11-18 12:23:26 user confirmed L_own = baseline_aug ckpt_10000 (matched)
+11-18 15:50:23 old chain stopped at step-1 wait; replaced by chain_5090_v2.sh
+11-18 15:50:37 chain v2 start (replaces chain_5090.sh)
+11-18 16:56:38 local copies 0-3 done (16:56:12 copy3 rc=0)
+11-18 16:57:00 pulled aug4
+11-18 16:57:14 pulled aug5
+11-18 16:57:14 6 copies local, sizes: 630078458 
+11-18 17:58:06 pulled baseline_aug ckpt_10000
+11-18 21:13:48 g_aug rc=0
+11-18 21:13:48 weight-quality decision=g_own lambda_half=1.7994786337588942
+11-18 22:31:49 [test-insert] watching chain pid 753648
+11-19 06:47:50 A' aug train attempt 1 rc=0
+11-19 06:48:40 pulled baseline_aug ckpt_25000
+11-19 06:49:19 pulled baseline_aug ckpt_50000
+11-19 06:49:57 pulled baseline_aug ckpt_75000
+11-19 06:50:35 pulled baseline_aug ckpt_100000
+11-19 06:50:35 pulled baseline_aug logs
+11-19 06:54:08 eval Aprime_aug rc=0
+11-19 06:54:12 [test-insert] chain paused after A' aug dev eval
+11-19 07:01:32 eval baseline_aug rc=0
+11-19 07:01:32 AUG_ARMS_DONE
+11-19 07:01:32 [test-insert] test eval start
+11-19 07:01:48 [test-insert] test eval rc=1
+11-19 07:01:48 [test-insert] chain resumed
+11-19 07:02:55 gated profile rc=0
+11-19 07:03:01 gated GPU checks rc=0
+11-19 08:03:10 gated train attempt 1 rc=0
+11-19 08:10:37 gated eval rc=0
+11-19 08:10:37 CHAIN_DONE
+11-19 11:23:03 [test-insert] 07:01 attempt OOM: chain was NOT paused (tmux re-continues stopped pane processes) and gated profile started alongside for ~16 s; re-running test eval alone

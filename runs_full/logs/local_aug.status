@@ -1,0 +1,7 @@
+11:59:01 pushed aug0
+13:08:13 pushed aug1
+14:17:29 pushed aug2
+15:44:21 copy3 start (wait loop had hung on tmux prefix match)
+16:56:12 copy3 rc=0
+16:56:28 pushed aug3
+LOCAL_DONE

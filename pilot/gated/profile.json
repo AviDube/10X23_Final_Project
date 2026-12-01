@@ -1,0 +1,11 @@
+{
+ "steps": 200,
+ "step_time": 0.35920226176579795,
+ "step_time_std": 0.0007544044865450021,
+ "peak_mem_allocated_gb": 19.044769792,
+ "peak_mem_reserved_gb": 21.346910208,
+ "baseline_step_time": 0.343,
+ "baseline_peak_mem_gb": 17.7,
+ "micro_batch": 32,
+ "gpu": "NVIDIA GeForce RTX 5090"
+}

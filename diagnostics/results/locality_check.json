@@ -1,0 +1,8 @@
+{
+ "n": 50,
+ "seed": 1,
+ "uniform_baseline": 0.0625,
+ "mean_share_inside_cell": 0.12715096771717072,
+ "median": 0.08610869944095612,
+ "frac_clips_share_gt_0p5": 0.02
+}

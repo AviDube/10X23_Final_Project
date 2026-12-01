@@ -1,0 +1,21 @@
+{
+ "loss_top20": 2.8874454275767008,
+ "loss_rest": 1.978745739062627,
+ "loss_all": 2.1604856806437174,
+ "gain_all": -0.12045373903711638,
+ "gain_top20": 0.6218858833163977,
+ "shuf_gap_all": 0.7289678839683532,
+ "shuf_gap_top20": 1.5507854167322317,
+ "psnr_true": 20.802732467651367,
+ "lpips_true": 0.0780595913529396,
+ "psnr_shuf": 16.417091369628906,
+ "lpips_shuf": 0.148065984249115,
+ "name": "weighted_anneal_lam0.5_10000",
+ "ckpt": "pilot/runs/weighted_anneal_lam0.5/ckpt_10000",
+ "n_eval": 1000,
+ "n_gen": 200,
+ "lpips_impl": "pip lpips 0.1.4 vgg",
+ "gen_seed": 0,
+ "eval_subset_seed": 0,
+ "shuffle_perm_seed": 0
+}

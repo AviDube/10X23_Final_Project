@@ -1,0 +1,17 @@
+{
+ "loss_top20": 2.9226401120821635,
+ "loss_rest": 2.182410179773967,
+ "loss_all": 2.3304561737060547,
+ "gain_all": -0.29042423138717804,
+ "gain_top20": 0.5866912126690149,
+ "shuf_gap_all": 1.029237124300003,
+ "shuf_gap_top20": 2.326843235423168,
+ "name": "weighted_5000",
+ "ckpt": "/home/avid/gen_air/iVideoGPT/pilot/runs/weighted/ckpt_5000",
+ "n_eval": 1000,
+ "n_gen": 0,
+ "lpips_impl": "pip lpips 0.1.4 vgg",
+ "gen_seed": 0,
+ "eval_subset_seed": 0,
+ "shuffle_perm_seed": 0
+}

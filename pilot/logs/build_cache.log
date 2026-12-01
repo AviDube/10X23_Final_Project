@@ -1,0 +1,236 @@
+train trajectories (minus dev): 41101; dev: 2163
+dev: 16/2163 windows, 1s elapsed, eta 86s
+train: 15/616515 windows, 0s elapsed, eta 12796s
+train: 3015/616515 windows, 22s elapsed, eta 4450s
+train: 6015/616515 windows, 43s elapsed, eta 4404s
+train: 9015/616515 windows, 65s elapsed, eta 4375s
+train: 12015/616515 windows, 86s elapsed, eta 4350s
+train: 15015/616515 windows, 108s elapsed, eta 4327s
+train: 18015/616515 windows, 130s elapsed, eta 4305s
+train: 21015/616515 windows, 151s elapsed, eta 4287s
+train: 24015/616515 windows, 177s elapsed, eta 4374s
+train: 27015/616515 windows, 199s elapsed, eta 4340s
+train: 30015/616515 windows, 221s elapsed, eta 4309s
+train: 33015/616515 windows, 242s elapsed, eta 4279s
+train: 36015/616515 windows, 264s elapsed, eta 4251s
+train: 39015/616515 windows, 285s elapsed, eta 4224s
+train: 42015/616515 windows, 317s elapsed, eta 4328s
+train: 45015/616515 windows, 350s elapsed, eta 4450s
+train: 48015/616515 windows, 393s elapsed, eta 4651s
+train: 51015/616515 windows, 436s elapsed, eta 4832s
+train: 54015/616515 windows, 458s elapsed, eta 4765s
+train: 57015/616515 windows, 481s elapsed, eta 4720s
+train: 60015/616515 windows, 503s elapsed, eta 4661s
+train: 63015/616515 windows, 524s elapsed, eta 4604s
+train: 66015/616515 windows, 546s elapsed, eta 4551s
+train: 69015/616515 windows, 567s elapsed, eta 4500s
+train: 72015/616515 windows, 589s elapsed, eta 4452s
+train: 75015/616515 windows, 610s elapsed, eta 4406s
+train: 78015/616515 windows, 632s elapsed, eta 4361s
+train: 81015/616515 windows, 653s elapsed, eta 4319s
+train: 84015/616515 windows, 675s elapsed, eta 4277s
+train: 87015/616515 windows, 696s elapsed, eta 4238s
+train: 90015/616515 windows, 718s elapsed, eta 4199s
+train: 93015/616515 windows, 739s elapsed, eta 4162s
+train: 96015/616515 windows, 761s elapsed, eta 4125s
+train: 99015/616515 windows, 782s elapsed, eta 4090s
+train: 102015/616515 windows, 804s elapsed, eta 4055s
+train: 105015/616515 windows, 825s elapsed, eta 4021s
+train: 108015/616515 windows, 847s elapsed, eta 3987s
+train: 111015/616515 windows, 868s elapsed, eta 3955s
+train: 114015/616515 windows, 890s elapsed, eta 3922s
+train: 117015/616515 windows, 911s elapsed, eta 3891s
+train: 120015/616515 windows, 933s elapsed, eta 3860s
+train: 123015/616515 windows, 954s elapsed, eta 3829s
+train: 126015/616515 windows, 976s elapsed, eta 3799s
+train: 129015/616515 windows, 997s elapsed, eta 3769s
+train: 132015/616515 windows, 1019s elapsed, eta 3739s
+train: 135015/616515 windows, 1040s elapsed, eta 3710s
+train: 138015/616515 windows, 1062s elapsed, eta 3681s
+train: 141015/616515 windows, 1083s elapsed, eta 3653s
+train: 144015/616515 windows, 1105s elapsed, eta 3625s
+train: 147015/616515 windows, 1126s elapsed, eta 3597s
+train: 150015/616515 windows, 1148s elapsed, eta 3569s
+train: 153015/616515 windows, 1169s elapsed, eta 3542s
+train: 156015/616515 windows, 1191s elapsed, eta 3514s
+train: 159015/616515 windows, 1212s elapsed, eta 3487s
+train: 162015/616515 windows, 1234s elapsed, eta 3461s
+train: 165015/616515 windows, 1255s elapsed, eta 3434s
+train: 168015/616515 windows, 1276s elapsed, eta 3407s
+train: 171015/616515 windows, 1298s elapsed, eta 3381s
+train: 174015/616515 windows, 1319s elapsed, eta 3355s
+train: 177015/616515 windows, 1341s elapsed, eta 3329s
+train: 180015/616515 windows, 1362s elapsed, eta 3304s
+train: 183015/616515 windows, 1384s elapsed, eta 3278s
+train: 186015/616515 windows, 1405s elapsed, eta 3252s
+train: 189015/616515 windows, 1427s elapsed, eta 3227s
+train: 192015/616515 windows, 1448s elapsed, eta 3202s
+train: 195015/616515 windows, 1470s elapsed, eta 3176s
+train: 198015/616515 windows, 1491s elapsed, eta 3151s
+train: 201015/616515 windows, 1513s elapsed, eta 3126s
+train: 204015/616515 windows, 1534s elapsed, eta 3101s
+train: 207015/616515 windows, 1555s elapsed, eta 3077s
+train: 210015/616515 windows, 1577s elapsed, eta 3052s
+train: 213015/616515 windows, 1598s elapsed, eta 3028s
+train: 216015/616515 windows, 1620s elapsed, eta 3003s
+train: 219015/616515 windows, 1641s elapsed, eta 2979s
+train: 222015/616515 windows, 1663s elapsed, eta 2954s
+train: 225015/616515 windows, 1684s elapsed, eta 2930s
+train: 228015/616515 windows, 1706s elapsed, eta 2906s
+train: 231015/616515 windows, 1727s elapsed, eta 2882s
+train: 234015/616515 windows, 1749s elapsed, eta 2858s
+train: 237015/616515 windows, 1770s elapsed, eta 2834s
+train: 240015/616515 windows, 1791s elapsed, eta 2810s
+train: 243015/616515 windows, 1813s elapsed, eta 2786s
+train: 246015/616515 windows, 1834s elapsed, eta 2763s
+train: 249015/616515 windows, 1856s elapsed, eta 2739s
+train: 252015/616515 windows, 1877s elapsed, eta 2715s
+train: 255015/616515 windows, 1899s elapsed, eta 2692s
+train: 258015/616515 windows, 1920s elapsed, eta 2668s
+train: 261015/616515 windows, 1942s elapsed, eta 2645s
+train: 264015/616515 windows, 1963s elapsed, eta 2621s
+train: 267015/616515 windows, 1985s elapsed, eta 2598s
+train: 270015/616515 windows, 2006s elapsed, eta 2575s
+train: 273015/616515 windows, 2028s elapsed, eta 2551s
+train: 276015/616515 windows, 2049s elapsed, eta 2528s
+train: 279015/616515 windows, 2071s elapsed, eta 2505s
+train: 282015/616515 windows, 2092s elapsed, eta 2481s
+train: 285015/616515 windows, 2114s elapsed, eta 2458s
+train: 288015/616515 windows, 2135s elapsed, eta 2435s
+train: 291015/616515 windows, 2157s elapsed, eta 2412s
+train: 294015/616515 windows, 2178s elapsed, eta 2389s
+train: 297015/616515 windows, 2199s elapsed, eta 2366s
+train: 300015/616515 windows, 2221s elapsed, eta 2343s
+train: 303015/616515 windows, 2242s elapsed, eta 2320s
+train: 306015/616515 windows, 2264s elapsed, eta 2297s
+train: 309015/616515 windows, 2285s elapsed, eta 2274s
+train: 312015/616515 windows, 2307s elapsed, eta 2251s
+train: 315015/616515 windows, 2328s elapsed, eta 2228s
+train: 318015/616515 windows, 2350s elapsed, eta 2206s
+train: 321015/616515 windows, 2371s elapsed, eta 2183s
+train: 324015/616515 windows, 2393s elapsed, eta 2160s
+train: 327015/616515 windows, 2414s elapsed, eta 2137s
+train: 330015/616515 windows, 2436s elapsed, eta 2115s
+train: 333015/616515 windows, 2457s elapsed, eta 2092s
+train: 336015/616515 windows, 2479s elapsed, eta 2069s
+train: 339015/616515 windows, 2500s elapsed, eta 2047s
+train: 342015/616515 windows, 2522s elapsed, eta 2024s
+train: 345015/616515 windows, 2543s elapsed, eta 2001s
+train: 348015/616515 windows, 2565s elapsed, eta 1979s
+train: 351015/616515 windows, 2586s elapsed, eta 1956s
+train: 354015/616515 windows, 2608s elapsed, eta 1934s
+train: 357015/616515 windows, 2629s elapsed, eta 1911s
+train: 360015/616515 windows, 2651s elapsed, eta 1888s
+train: 363015/616515 windows, 2672s elapsed, eta 1866s
+train: 366015/616515 windows, 2694s elapsed, eta 1844s
+train: 369015/616515 windows, 2715s elapsed, eta 1821s
+train: 372015/616515 windows, 2737s elapsed, eta 1799s
+train: 375015/616515 windows, 2758s elapsed, eta 1776s
+train: 378015/616515 windows, 2780s elapsed, eta 1754s
+train: 381015/616515 windows, 2801s elapsed, eta 1731s
+train: 384015/616515 windows, 2823s elapsed, eta 1709s
+train: 387015/616515 windows, 2844s elapsed, eta 1687s
+train: 390015/616515 windows, 2865s elapsed, eta 1664s
+train: 393015/616515 windows, 2887s elapsed, eta 1642s
+train: 396015/616515 windows, 2908s elapsed, eta 1619s
+train: 399015/616515 windows, 2930s elapsed, eta 1597s
+train: 402015/616515 windows, 2951s elapsed, eta 1575s
+train: 405015/616515 windows, 2973s elapsed, eta 1552s
+train: 408015/616515 windows, 2994s elapsed, eta 1530s
+train: 411015/616515 windows, 3016s elapsed, eta 1508s
+train: 414015/616515 windows, 3037s elapsed, eta 1486s
+train: 417015/616515 windows, 3059s elapsed, eta 1463s
+train: 420015/616515 windows, 3080s elapsed, eta 1441s
+train: 423015/616515 windows, 3102s elapsed, eta 1419s
+train: 426015/616515 windows, 3123s elapsed, eta 1397s
+train: 429015/616515 windows, 3145s elapsed, eta 1374s
+train: 432015/616515 windows, 3166s elapsed, eta 1352s
+train: 435015/616515 windows, 3188s elapsed, eta 1330s
+train: 438015/616515 windows, 3209s elapsed, eta 1308s
+train: 441015/616515 windows, 3231s elapsed, eta 1286s
+train: 444015/616515 windows, 3252s elapsed, eta 1263s
+train: 447015/616515 windows, 3274s elapsed, eta 1241s
+train: 450015/616515 windows, 3295s elapsed, eta 1219s
+train: 453015/616515 windows, 3317s elapsed, eta 1197s
+train: 456015/616515 windows, 3338s elapsed, eta 1175s
+train: 459015/616515 windows, 3360s elapsed, eta 1153s
+train: 462015/616515 windows, 3381s elapsed, eta 1131s
+train: 465015/616515 windows, 3402s elapsed, eta 1108s
+train: 468015/616515 windows, 3424s elapsed, eta 1086s
+train: 471015/616515 windows, 3445s elapsed, eta 1064s
+train: 474015/616515 windows, 3467s elapsed, eta 1042s
+train: 477015/616515 windows, 3488s elapsed, eta 1020s
+train: 480015/616515 windows, 3510s elapsed, eta 998s
+train: 483015/616515 windows, 3531s elapsed, eta 976s
+train: 486015/616515 windows, 3553s elapsed, eta 954s
+train: 489015/616515 windows, 3574s elapsed, eta 932s
+train: 492015/616515 windows, 3596s elapsed, eta 910s
+train: 495015/616515 windows, 3617s elapsed, eta 888s
+train: 498015/616515 windows, 3639s elapsed, eta 866s
+train: 501015/616515 windows, 3660s elapsed, eta 844s
+train: 504015/616515 windows, 3681s elapsed, eta 822s
+train: 507015/616515 windows, 3703s elapsed, eta 800s
+train: 510015/616515 windows, 3724s elapsed, eta 778s
+train: 513015/616515 windows, 3746s elapsed, eta 756s
+train: 516015/616515 windows, 3767s elapsed, eta 734s
+train: 519015/616515 windows, 3789s elapsed, eta 712s
+train: 522015/616515 windows, 3810s elapsed, eta 690s
+train: 525015/616515 windows, 3832s elapsed, eta 668s
+train: 528015/616515 windows, 3853s elapsed, eta 646s
+train: 531015/616515 windows, 3875s elapsed, eta 624s
+train: 534015/616515 windows, 3896s elapsed, eta 602s
+train: 537015/616515 windows, 3918s elapsed, eta 580s
+train: 540015/616515 windows, 3939s elapsed, eta 558s
+train: 543015/616515 windows, 3961s elapsed, eta 536s
+train: 546015/616515 windows, 3982s elapsed, eta 514s
+train: 549015/616515 windows, 4004s elapsed, eta 492s
+train: 552015/616515 windows, 4025s elapsed, eta 470s
+train: 555015/616515 windows, 4047s elapsed, eta 448s
+train: 558015/616515 windows, 4068s elapsed, eta 426s
+train: 561015/616515 windows, 4090s elapsed, eta 405s
+train: 564015/616515 windows, 4111s elapsed, eta 383s
+train: 567015/616515 windows, 4133s elapsed, eta 361s
+train: 570015/616515 windows, 4154s elapsed, eta 339s
+train: 573015/616515 windows, 4175s elapsed, eta 317s
+train: 576015/616515 windows, 4197s elapsed, eta 295s
+train: 579015/616515 windows, 4218s elapsed, eta 273s
+train: 582015/616515 windows, 4240s elapsed, eta 251s
+train: 585015/616515 windows, 4261s elapsed, eta 229s
+train: 588015/616515 windows, 4283s elapsed, eta 208s
+train: 591015/616515 windows, 4304s elapsed, eta 186s
+train: 594015/616515 windows, 4325s elapsed, eta 164s
+train: 597015/616515 windows, 4346s elapsed, eta 142s
+train: 600015/616515 windows, 4368s elapsed, eta 120s
+train: 603015/616515 windows, 4389s elapsed, eta 98s
+train: 606015/616515 windows, 4410s elapsed, eta 76s
+train: 609015/616515 windows, 4431s elapsed, eta 55s
+train: 612015/616515 windows, 4452s elapsed, eta 33s
+train: 615015/616515 windows, 4473s elapsed, eta 11s
+{
+ "n_train_traj": 41101,
+ "n_dev_traj": 2163,
+ "offsets_per_traj": 15,
+ "tf32": {
+  "matmul": false,
+  "cudnn": false
+ },
+ "torch": "2.11.0+cu128",
+ "tokenizer": "pretrained_models/ivideogpt-bair-64-act-cond/tokenizer",
+ "augmentation": "none (deviation: official loader augments on the fly)",
+ "dev_seconds": 15.70786166191101,
+ "train_seconds": 4483.8715534210205,
+ "n_train_windows": 616515,
+ "bytes": {
+  "dev_L_free.npy": 2076608,
+  "dev_actions.npy": 553856,
+  "dev_files.txt": 125454,
+  "dev_labels.npy": 2210714,
+  "dev_tokens.npy": 2210714,
+  "train_actions.npy": 157827968,
+  "train_files.txt": 2383858,
+  "train_index.npy": 4932248,
+  "train_labels.npy": 630078458,
+  "train_tokens.npy": 630078458
+ },
+ "total_gb": 1.432478336
+}

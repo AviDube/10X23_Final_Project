@@ -1,0 +1,47 @@
+/home/avid/gen_air/iVideoGPT/ivideogpt/utils/video_metric.py:58: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  @custom_fwd(cast_inputs=torch.float32)
+/home/avid/gen_air/venv/lib/python3.10/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/avid/gen_air/venv/lib/python3.10/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+[EvalDataset] Find 256 test episodes in bair_robot_pushing
+Traceback (most recent call last):
+  File "/home/avid/gen_air/iVideoGPT/runs_full/scripts/eval_test_aug.py", line 121, in <module>
+    gen = model.generate(tok[i:i + GEN_BS, :PROMPT_LEN], **GEN_KWARGS, pad_token_id=50256, action=aa[i:i + GEN_BS])
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/avid/gen_air/iVideoGPT/ivideogpt/transformer/action_model.py", line 101, in generate
+    predicted_token = self.llm.generate(
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/transformers/generation/utils.py", line 1592, in generate
+    return self.sample(
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/transformers/generation/utils.py", line 2696, in sample
+    outputs = self(
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 1176, in forward
+    outputs = self.model(
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 1019, in forward
+    layer_outputs = decoder_layer(
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 740, in forward
+    hidden_states, self_attn_weights, present_key_value = self.self_attn(
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py", line 655, in forward
+    key_states, value_states = past_key_value.update(key_states, value_states, self.layer_idx, cache_kwargs)
+  File "/home/avid/gen_air/venv/lib/python3.10/site-packages/transformers/cache_utils.py", line 132, in update
+    self.value_cache[layer_idx] = torch.cat([self.value_cache[layer_idx], value_states], dim=-2)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 98.00 MiB. GPU 0 has a total capacity of 31.33 GiB of which 124.38 MiB is free. Including non-PyTorch memory, this process has 9.75 GiB memory in use. Process 1340676 has 20.47 GiB memory in use. Of the allocated memory 7.61 GiB is allocated by PyTorch, and 1.57 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

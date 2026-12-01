@@ -1,0 +1,13 @@
+{
+ "builtin_loss": 3.9130260944366455,
+ "first_batch_checksum": 19384798,
+ "B_distance": {
+  "eps0_loss": 3.913026141421207,
+  "abs_diff": 4.698456157470332e-08
+ },
+ "B_uniform": {
+  "eps0_loss": 3.913026141421207,
+  "abs_diff": 4.698456157470332e-08
+ },
+ "passed": true
+}

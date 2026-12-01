@@ -1,0 +1,96 @@
+{
+ "g_own": {
+  "g_plus_share_top20": 0.5224192142486572,
+  "top20_overlap": 0.5669402065033133,
+  "spearman": 0.4198256337312714
+ },
+ "L_free_bf16": {
+  "g_plus_share_top20": 0.4542246162891388,
+  "top20_overlap": 0.463804130066266,
+  "spearman": 0.3278572849758045
+ },
+ "reference": {
+  "official_g_best_case": 0.7220810055732727,
+  "action_free_only": 0.4548957943916321
+ },
+ "dev_windows": 2163,
+ "n_tokens": 519120,
+ "dev_mean_g_own": -0.1363503783941269,
+ "dev_mean_g_own_plus": 0.2707674205303192,
+ "note": "dev cache tokens agree with the diagnostic tokens on 99.69% of dynamics tokens (pilot g_meta)",
+ "seconds": 7.601121187210083,
+ "decision": "g_own"
+}
+/home/avid/gen_air/iVideoGPT/runs_full/scripts/compute_g_aug.py:64: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  ac = torch.from_numpy(np.asarray(act_np[i:i + bs])).to(device)
+[g_aug0] 12800/616515 windows, 40s
+[g_aug0] 140800/616515 windows, 446s
+[g_aug0] 268800/616515 windows, 852s
+[g_aug0] 396800/616515 windows, 1258s
+[g_aug0] 524800/616515 windows, 1663s
+[g_aug1] 12800/616515 windows, 1995s
+[g_aug1] 140800/616515 windows, 2401s
+[g_aug1] 268800/616515 windows, 2807s
+[g_aug1] 396800/616515 windows, 3213s
+[g_aug1] 524800/616515 windows, 3619s
+[g_aug2] 12800/616515 windows, 3950s
+[g_aug2] 140800/616515 windows, 4356s
+[g_aug2] 268800/616515 windows, 4762s
+[g_aug2] 396800/616515 windows, 5168s
+[g_aug2] 524800/616515 windows, 5573s
+[g_aug3] 12800/616515 windows, 5905s
+[g_aug3] 140800/616515 windows, 6310s
+[g_aug3] 268800/616515 windows, 6716s
+[g_aug3] 396800/616515 windows, 7122s
+[g_aug3] 524800/616515 windows, 7527s
+[g_aug4] 12800/616515 windows, 7859s
+[g_aug4] 140800/616515 windows, 8264s
+[g_aug4] 268800/616515 windows, 8670s
+[g_aug4] 396800/616515 windows, 9076s
+[g_aug4] 524800/616515 windows, 9481s
+[g_aug5] 12800/616515 windows, 9813s
+[g_aug5] 140800/616515 windows, 10218s
+[g_aug5] 268800/616515 windows, 10624s
+[g_aug5] 396800/616515 windows, 11030s
+[g_aug5] 524800/616515 windows, 11435s
+{
+ "label": "FULL RUN (augmented): g_aug from official ACTION-FREE + own AUGMENTED baseline ckpt_10000; no official act-cond model",
+ "own_ckpt": "runs_full/baseline_aug/ckpt_10000",
+ "K": 6,
+ "free_ckpt": "pretrained_models/ivideogpt-bair-64-act-free",
+ "autocast": "bf16",
+ "tf32": false,
+ "torch": "2.11.0+cu128",
+ "weight_quality": {
+  "g_own": {
+   "g_plus_share_top20": 0.5224192142486572,
+   "top20_overlap": 0.5669402065033133,
+   "spearman": 0.4198256337312714
+  },
+  "L_free_bf16": {
+   "g_plus_share_top20": 0.4542246162891388,
+   "top20_overlap": 0.463804130066266,
+   "spearman": 0.3278572849758045
+  },
+  "reference": {
+   "official_g_best_case": 0.7220810055732727,
+   "action_free_only": 0.4548957943916321
+  },
+  "dev_windows": 2163,
+  "n_tokens": 519120,
+  "dev_mean_g_own": -0.1363503783941269,
+  "dev_mean_g_own_plus": 0.2707674205303192,
+  "note": "dev cache tokens agree with the diagnostic tokens on 99.69% of dynamics tokens (pilot g_meta)",
+  "seconds": 7.601121187210083,
+  "decision": "g_own"
+ },
+ "train_seconds": 11725.858405351639,
+ "g_aug_train": {
+  "mean": -0.11667907020476934,
+  "mean_plus": 0.2778582588422071,
+  "n_tokens": 887781600,
+  "copies": 6
+ },
+ "lambda_own": 3.5989572675177883,
+ "lambda_own_half": 1.7994786337588942
+}

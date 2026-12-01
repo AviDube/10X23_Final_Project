@@ -1,0 +1,25 @@
+/home/avid/gen_air/venv/lib/python3.10/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/avid/gen_air/venv/lib/python3.10/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+{
+ "loss_top20": 2.7566593489646913,
+ "loss_rest": 2.104787472645442,
+ "loss_all": 2.235161840311686,
+ "gain_all": -0.19512990694840748,
+ "gain_top20": 0.7526719599763553,
+ "shuf_gap_all": 0.8877573132912319,
+ "shuf_gap_top20": 1.8097259854475656,
+ "psnr_true": 20.599010467529297,
+ "lpips_true": 0.08084376901388168,
+ "psnr_shuf": 16.295761108398438,
+ "lpips_shuf": 0.15184101462364197,
+ "name": "weighted_10000",
+ "ckpt": "/home/avid/gen_air/iVideoGPT/pilot/runs/weighted/ckpt_10000",
+ "n_eval": 1000,
+ "n_gen": 200,
+ "lpips_impl": "pip lpips 0.1.4 vgg",
+ "gen_seed": 0,
+ "eval_subset_seed": 0,
+ "shuffle_perm_seed": 0
+}
