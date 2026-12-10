@@ -10,3 +10,7 @@ mbrl/demonstrations
 *_preprocessed
 *.log
 .git
+# Reports and handoff notes stay local
+*.md
+!README.md
+!**/README.md
