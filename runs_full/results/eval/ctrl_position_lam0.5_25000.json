@@ -1,0 +1,16 @@
+{
+ "loss_top20": 2.728553040981293,
+ "loss_rest": 1.9038563287258148,
+ "loss_all": 2.068795669047038,
+ "gain_all": -0.02876373246957858,
+ "gain_top20": 0.7807782737165689,
+ "shuf_gap_all": 0.6205163374225298,
+ "shuf_gap_top20": 1.4091231202036143,
+ "label": "FULL RUN",
+ "name": "ctrl_position_lam0.5_25000",
+ "run": "ctrl_position_lam0.5",
+ "step": 25000,
+ "n_eval": 1000,
+ "eval_subset_seed": 0,
+ "shuffle_perm_seed": 0
+}

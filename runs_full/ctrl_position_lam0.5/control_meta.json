@@ -1,0 +1,20 @@
+{
+ "control": "position",
+ "argv": [
+  "runs_full/scripts/train_control.py",
+  "--name",
+  "ctrl_position_lam0.5",
+  "--loss",
+  "aprime",
+  "--K",
+  "6",
+  "--weights_dir",
+  "runs_full/weights_control",
+  "--lam",
+  "1.7994786337588942",
+  "--micro",
+  "16"
+ ],
+ "shuffle_seed_base": 2000000,
+ "doc": "Controls for A' (action-focused loss weighting), 2026-12-02. Same trainer, data, seeds, lambda and normalization as\nAprime_aug_lam0.5 (train_aug.py --loss aprime --K 6 --lam 1.7994786337588942); only the per-token g fed into\nw = 1 + lam * max(0, g) is replaced:\n\n  --control position : g = gpos_plus[position] for every window (runs_full/weights_control/gpos_plus.npy = per-position\n                       mean of max(0, g_own) over all 6 copies x 616,515 windows). Keeps WHERE A' puts weight on average,\n                       removes all per-clip information. Per-position mean weight equals A''s.\n  --control shuffled : the batch's own g_own values, randomly permuted across all 64 x 240 dynamics tokens of the batch\n                       (torch.Generator seed 2_000_000 + step, as the pilot's shuffled control). Keeps the weight\n                       distribution, removes both position and clip information.\n\nEverything else is train_aug.py unchanged (imported; this wrapper patches AugData only). The weighting itself\n(clamp, normalization to mean 1 over labelled tokens) stays in train_aug.py.\nUsage (repo root):\n    python runs_full/scripts/train_control.py --control shuffled --name ctrl_shuffled_lam0.5 --loss aprime --K 6         --weights_dir runs_full/weights_aug --lam 1.7994786337588942 --micro 32\n    python -m torch.distributed.run --nproc_per_node 2 runs_full/scripts/train_control.py --control position         --name ctrl_position_lam0.5 --loss aprime --K 6 --weights_dir runs_full/weights_control --lam 1.7994786337588942 --micro 16\n"
+}

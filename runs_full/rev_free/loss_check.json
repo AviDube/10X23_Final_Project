@@ -1,0 +1,1 @@
+{"builtin_loss": 4.487504959106445, "our_mean": 4.487494563484514, "abs_diff": 1.039562193128063e-05, "tolerance": "relative 1e-5 (step-0 loss is ~4.6 here, so absolute 1e-5 is bf16-tight)", "passed": true}

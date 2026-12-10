@@ -8,3 +8,5 @@ results/test/cache/
 i3d_features.npz
 *.heartbeat
 logs/pushed_*
+**/*_uint8.npy
+results/rev_smoke/

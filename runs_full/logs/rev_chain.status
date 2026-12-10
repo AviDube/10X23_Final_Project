@@ -1,0 +1,7 @@
+12-01 13:54:04 rev chain start
+12-01 23:34:06 rev_cond 100k done
+12-01 23:36:07 rev_free 100k done
+12-01 23:38:05 pulled rev_free
+12-01 23:38:10 eval smoke rc=1
+12-01 23:38:10 smoke failed: full eval NOT run (see eval_rev_smoke.log)
+12-01 23:59:37 eval full rc=0 (manual rerun after smoke fix)
