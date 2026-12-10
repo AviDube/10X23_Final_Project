@@ -10,7 +10,7 @@ Start with the results summary in `runs_full/results/writeup/RESULTS_SUMMARY.htm
 
 ### Getting the caches and weights (private, about 8 GB)
 
-The tokenized caches and A′ weights are too large for git. They are on a private Hugging Face dataset, [AviDube/10X23-data](https://huggingface.co/datasets/AviDube/10X23-data), with the same folder layout as this repo. Ask Avi for access, then run this from the repo root:
+The tokenized caches and Augmented weights are too large for git. They are on a private Hugging Face dataset, [AviDube/10X23-data](https://huggingface.co/datasets/AviDube/10X23-data), with the same folder layout as this repo.
 
 ```bash
 huggingface-cli login
